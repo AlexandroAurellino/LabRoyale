@@ -1,0 +1,3305 @@
+{
+  "Archer Queen": {
+    "name": "Archer Queen",
+    "id": 26000072,
+    "maxLevel": 4,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/p7OQmOAFTery7zCzlpDdm-LOD1kINTm42AwIHchZfWk.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "High damage single-target air & ground defense. Ability makes her a strong threat.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "tank_killer": 90,
+        "support": 85,
+        "champion": 100,
+        "win_condition": 40
+      }
+    }
+  },
+  "Archers": {
+    "name": "Archers",
+    "id": 26000001,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/W4Hmp8MTSdXANN8KdblbtHwtsbt0o749BbxNqmJYfA8.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/W4Hmp8MTSdXANN8KdblbtHwtsbt0o749BbxNqmJYfA8.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Cheap ranged support, effective against air and ground swarms. Vulnerable to small spells.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 70,
+        "distraction": 60,
+        "win_condition": 0
+      }
+    }
+  },
+  "Arrows": {
+    "name": "Arrows",
+    "id": 28000001,
+    "maxLevel": 14,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Flsoci-Y6y8ZFVi5uRFTmgkPnCmMyMVrU7YmmuPvSBo.png"
+    },
+    "rarity": "common",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "Excellent wide-area spell for clearing swarms like Minion Horde and Goblin Barrel.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 95,
+        "air_defense": 60,
+        "small_spell": 100
+      }
+    }
+  },
+  "Baby Dragon": {
+    "name": "Baby Dragon",
+    "id": 26000015,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/cjC9n4AvEZJ3urkVh-rwBkJ-aRSsydIMqSAV48hAih0.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/cjC9n4AvEZJ3urkVh-rwBkJ-aRSsydIMqSAV48hAih0.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Flying splash unit, great as support for tanks like Golem or Giant.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 80,
+        "support": 85,
+        "distraction": 70,
+        "mini_tank": 70
+      }
+    }
+  },
+  "Balloon": {
+    "name": "Balloon",
+    "id": 26000006,
+    "maxLevel": 9,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/qBipxLo-3hhCnPrApp2Nn3b2NgrSrvwzWytvREev0CY.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Primary win condition that targets buildings. High damage, slow-moving.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "win_condition": 100,
+        "bridge_spam": 60
+      }
+    }
+  },
+  "Bandit": {
+    "name": "Bandit",
+    "id": 26000046,
+    "maxLevel": 6,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/QWDdXMKJNpv0go-HYaWQWP6p8uIOHjqn-zX7G0p3DyM.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Fast-moving troop with a dash ability, excels in bridge spam and counter-attacks.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "bridge_spam": 95,
+        "secondary_win_con": 70,
+        "tank_killer": 50
+      }
+    }
+  },
+  "Barbarian Barrel": {
+    "name": "Barbarian Barrel",
+    "id": 28000015,
+    "maxLevel": 9,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Gb0G1yNy0i5cIGUHin8uoFWxqntNtRPhY_jeMXg7HnA.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "Versatile small spell that spawns a Barbarian, great for ground control and cycling.",
+      "attributes": {
+        "card_type": "spell_deploy",
+        "targets": ["ground"],
+        "range": "restricted",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 85,
+        "distraction": 60,
+        "small_spell": 100
+      }
+    }
+  },
+  "Barbarian Hut": {
+    "name": "Barbarian Hut",
+    "id": 27000005,
+    "maxLevel": 12,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/ho0nOG2y3Ch86elHHcocQs8Fv_QNe0cFJ2CijsxABZA.png"
+    },
+    "rarity": "rare",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "Spawner building that applies constant pressure and serves as a heavy defense.",
+      "attributes": {
+        "card_type": "building_spawner",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "stationary",
+        "cost_class": "high"
+      },
+      "roles": {
+        "support": 30,
+        "distraction": 75
+      }
+    }
+  },
+  "Barbarians": {
+    "name": "Barbarians",
+    "id": 26000008,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/TvJsuu2S4yhyk1jVYUAQwdKOnW4U77KuWWOTPOWnwfI.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/TvJsuu2S4yhyk1jVYUAQwdKOnW4U77KuWWOTPOWnwfI.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Strong defensive swarm against ground tanks like Giant or Hog Rider. Vulnerable to splash.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "tank_killer": 85,
+        "distraction": 80,
+        "bridge_spam": 50
+      }
+    }
+  },
+  "Bats": {
+    "name": "Bats",
+    "id": 26000049,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/EnIcvO21hxiNpoI-zO6MDjLmzwPbq8Z4JPo2OKoVUjU.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/EnIcvO21hxiNpoI-zO6MDjLmzwPbq8Z4JPo2OKoVUjU.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Cheap flying swarm, excellent for distracting and taking down units. Great cycle card.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "air", "buildings"],
+        "range": "melee_short",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "tank_killer": 60,
+        "distraction": 80,
+        "air_defense": 70
+      }
+    }
+  },
+  "Battle Healer": {
+    "name": "Battle Healer",
+    "id": 26000068,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/KdwXcoigS2Kg-cgA7BJJIANbUJG6SNgjetRQ-MegZ08.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Support troop that heals herself and surrounding allies while attacking.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "support": 90,
+        "distraction": 80,
+        "mini_tank": 80
+      }
+    }
+  },
+  "Battle Ram": {
+    "name": "Battle Ram",
+    "id": 26000036,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/dyc50V2cplKi4H7pq1B3I36pl_sEH5DQrNHboS_dbbM.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/dyc50V2cplKi4H7pq1B3I36pl_sEH5DQrNHboS_dbbM.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Dual-threat win condition that charges buildings and then spawns Barbarians.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "win_condition": 90,
+        "bridge_spam": 90,
+        "distraction": 60
+      }
+    }
+  },
+  "Berserker": {
+    "name": "Berserker",
+    "id": 26000102,
+    "maxLevel": 14,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/NA6W8S1JBYBlOPwD3dNvJLFvVDKq-UuBs_J3i3ewLFI.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A cheap mini tank with high damage and attack speed, making it great for cycling and pressure.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "tank_killer": 75,
+        "bridge_spam": 90,
+        "distraction": 60,
+        "mini_tank": 90
+      }
+    }
+  },
+  "Bomb Tower": {
+    "name": "Bomb Tower",
+    "id": 27000004,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/rirYRyHPc97emRjoH-c1O8uZCBzPVnToaGuNGusF3TQ.png"
+    },
+    "rarity": "rare",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "Excellent defensive building against ground swarms. Does not target air.",
+      "attributes": {
+        "card_type": "building_defensive",
+        "targets": ["ground"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 95,
+        "distraction": 85
+      }
+    }
+  },
+  "Bomber": {
+    "name": "Bomber",
+    "id": 26000013,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/12n1CesxKIcqVYntjxcF36EFA-ONw7Z-DoL0_rQrbdo.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/12n1CesxKIcqVYntjxcF36EFA-ONw7Z-DoL0_rQrbdo.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Cheap ground splasher, high damage but very low health. Great cycle card.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 85,
+        "support": 60
+      }
+    }
+  },
+  "Boss Bandit": {
+    "name": "Boss Bandit",
+    "id": 26000103,
+    "maxLevel": 4,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/nuceG9o7rAyvyc7D3sp2QSiRYtSOEgraq0NJkDf729s.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A powerful champion with a stronger dash mechanic than the regular Bandit, making it a very strong threat.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "fast",
+        "cost_class": "high"
+      },
+      "roles": {
+        "champion": 100,
+        "bridge_spam": 95,
+        "secondary_win_con": 85,
+        "mini_tank": 80
+      }
+    }
+  },
+  "Bowler": {
+    "name": "Bowler",
+    "id": 26000034,
+    "maxLevel": 9,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/SU4qFXmbQXWjvASxVI6z9IJuTYolx4A0MKK90sTIE88.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Heavy ground control unit that knocks back troops with its boulder.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "ranged",
+        "speed": "slow",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 90,
+        "control_position": 95,
+        "distraction": 80,
+        "mini_tank": 85
+      }
+    }
+  },
+  "Cannon": {
+    "name": "Cannon",
+    "id": 27000000,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png"
+    },
+    "rarity": "common",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "Cheap defensive building for pulling and damaging ground units. Does not target air.",
+      "attributes": {
+        "card_type": "building_defensive",
+        "targets": ["ground"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "low"
+      },
+      "roles": {
+        "tank_killer": 70,
+        "distraction": 85,
+        "cycle_card": 60
+      }
+    }
+  },
+  "Cannon Cart": {
+    "name": "Cannon Cart",
+    "id": 26000054,
+    "maxLevel": 9,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/aqwxRz8HXzqlMCO4WMXNA1txynjXTsLinknqsgZLbok.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A versatile threat that acts as a troop and then a stationary building.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "ranged",
+        "speed": "fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "secondary_win_con": 80,
+        "tank_killer": 85,
+        "bridge_spam": 75,
+        "distraction": 75,
+        "mini_tank": 80
+      }
+    }
+  },
+  "Cannoneer": {
+    "name": "Cannoneer",
+    "id": 159000001,
+    "maxLevel": 9,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/cUfU4UowRdbIiRvxv0ns4ezQUNndJTy7D2q4I_K_fzg.png"
+    },
+    "rarity": "epic",
+    "type": "tower troops",
+    "labroyale_meta": {
+      "notes": "A high-damage Tower Troop, specializing in single-target elimination.",
+      "attributes": {
+        "card_type": "tower_troop",
+        "targets": ["ground", "air"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "n/a"
+      },
+      "roles": {
+        "tank_killer": 90
+      }
+    }
+  },
+  "Clone": {
+    "name": "Clone",
+    "id": 28000013,
+    "maxLevel": 9,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/mHVCet-1TkwWq-pxVIU2ZWY9_2z7Z7wtP25ArEUsP_g.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "Duplicates troops in an area. High-risk, high-reward spell, powerful with units like Lava Hound or Golem.",
+      "attributes": {
+        "card_type": "spell_utility",
+        "targets": ["ground", "air"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 85,
+        "small_spell": 50
+      }
+    }
+  },
+  "Dagger Duchess": {
+    "name": "Dagger Duchess",
+    "id": 159000002,
+    "maxLevel": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/MVj028nMLCmBuP3HlV503uxVAxFg7jyliJVZ5JYJ1h8.png"
+    },
+    "rarity": "legendary",
+    "type": "tower troops",
+    "labroyale_meta": {
+      "notes": "A fast-attacking Tower Troop that builds up ammo over time.",
+      "attributes": {
+        "card_type": "tower_troop",
+        "targets": ["ground", "air"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "n/a"
+      },
+      "roles": {
+        "tank_killer": 80,
+        "swarm_clear": 80
+      }
+    }
+  },
+  "Dark Prince": {
+    "name": "Dark Prince",
+    "id": 26000027,
+    "maxLevel": 9,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/M7fXlrKXHu2IvpSGpk36kXVstslbR08Bbxcy0jQcln8.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Provides ground splash damage and has a shield. Strong in bridge spam and as support.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 80,
+        "bridge_spam": 85,
+        "distraction": 75,
+        "mini_tank": 85
+      }
+    }
+  },
+  "Dart Goblin": {
+    "name": "Dart Goblin",
+    "id": 26000040,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Fast-hitting glass cannon. Excellent for chip damage and baiting small spells.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "siege",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "secondary_win_con": 75,
+        "tank_killer": 70,
+        "bridge_spam": 70
+      }
+    }
+  },
+  "Earthquake": {
+    "name": "Earthquake",
+    "id": 28000014,
+    "maxLevel": 12,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/XeQXcrUu59C52DslyZVwCnbi4yamID-WxfVZLShgZmE.png"
+    },
+    "rarity": "rare",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "Excellent spell for damaging buildings and slowing down ground troops.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 70,
+        "control_position": 80,
+        "secondary_win_con": 60,
+        "small_spell": 100
+      }
+    }
+  },
+  "Electro Dragon": {
+    "name": "Electro Dragon",
+    "id": 26000063,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/tN9h6lnMNPCNsx0LMFmvpHgznbDZ1fBRkx-C7UfNmfY.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/tN9h6lnMNPCNsx0LMFmvpHgznbDZ1fBRkx-C7UfNmfY.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Flying troop that stuns and chains its attack between multiple targets. Strong support unit.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "control_reset": 90,
+        "support": 75
+      }
+    }
+  },
+  "Electro Giant": {
+    "name": "Electro Giant",
+    "id": 26000085,
+    "maxLevel": 9,
+    "elixirCost": 7,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/_uChZkNHAMq6tPb3v6A49xinOe3CnhjstOhG6OZbPYc.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Heavy tank that stuns surrounding units upon taking damage. A powerful win condition.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "slow",
+        "cost_class": "high"
+      },
+      "roles": {
+        "win_condition": 95,
+        "control_reset": 85,
+        "swarm_clear": 70
+      }
+    }
+  },
+  "Electro Spirit": {
+    "name": "Electro Spirit",
+    "id": 26000084,
+    "maxLevel": 14,
+    "elixirCost": 1,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/WKd4-IAFsgPpMo7dDi9sujmYjRhOMEWiE07OUJpvD9g.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Cheap cycle card that stuns and chains its attack to multiple units.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "control_reset": 85,
+        "swarm_clear": 60,
+        "distraction": 70
+      }
+    }
+  },
+  "Electro Wizard": {
+    "name": "Electro Wizard",
+    "id": 26000042,
+    "maxLevel": 6,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/RsFaHgB3w6vXsTjXdPr3x8l_GbV9TbOUCvIx07prbrQ.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Excellent defensive unit that spawns with a Zap, stuns two targets, and resets charges.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "control_reset": 95,
+        "support": 80
+      }
+    }
+  },
+  "Elite Barbarians": {
+    "name": "Elite Barbarians",
+    "id": 26000043,
+    "maxLevel": 14,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/C88C5JH_F3lLZj6K-tLcMo5DPjrFmvzIb1R2M6xCfTE.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Very fast and high-damage duo. A strong threat card, especially on counter-attacks.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "very_fast",
+        "cost_class": "high"
+      },
+      "roles": {
+        "tank_killer": 90,
+        "bridge_spam": 95,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Elixir Collector": {
+    "name": "Elixir Collector",
+    "id": 27000007,
+    "maxLevel": 12,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/BGLo3Grsp81c72EpxLLk-Sofk3VY56zahnUNOv3JcT0.png"
+    },
+    "rarity": "rare",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A building that generates extra Elixir over time. A high-risk, high-reward investment card.",
+      "attributes": {
+        "card_type": "building_spawner",
+        "targets": [],
+        "range": "n/a",
+        "speed": "stationary",
+        "cost_class": "high"
+      },
+      "roles": {
+        "support": 90
+      }
+    }
+  },
+  "Elixir Golem": {
+    "name": "Elixir Golem",
+    "id": 26000067,
+    "maxLevel": 12,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/puhMsZjCIqy21HW3hYxjrk_xt8NIPyFqjRy-BeLKZwo.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A unique win condition that gives Elixir back to the opponent upon defeat. High offensive potential.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "win_condition": 90,
+        "distraction": 70
+      }
+    }
+  },
+  "Executioner": {
+    "name": "Executioner",
+    "id": 26000045,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/9XL5BP2mqzV8kza6KF8rOxrpCZTyuGLp2l413DTjEoM.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/9XL5BP2mqzV8kza6KF8rOxrpCZTyuGLp2l413DTjEoM.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Powerful defensive troop with a boomerang axe that hits twice, dealing area damage to air and ground.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 100,
+        "tank_killer": 50,
+        "support": 80
+      }
+    }
+  },
+  "Fire Spirit": {
+    "name": "Fire Spirit",
+    "id": 26000031,
+    "maxLevel": 14,
+    "elixirCost": 1,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/16-BqusVvynIgYI8_Jci3LDC-r8AI_xaIYLgXqtlmS8.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A single spirit that deals area damage to air and ground. Excellent cheap cycle card.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "very_fast",
+        "cost_class": "cycle"
+      },
+      "roles": {
+        "swarm_clear": 85,
+        "distraction": 70,
+        "secondary_win_con": 40
+      }
+    }
+  },
+  "Fireball": {
+    "name": "Fireball",
+    "id": 28000000,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
+    },
+    "rarity": "rare",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "Versatile medium-damage spell, great for clearing support troops and damaging towers.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "big_spell": 100,
+        "control_position": 80,
+        "swarm_clear": 70
+      }
+    }
+  },
+  "Firecracker": {
+    "name": "Firecracker",
+    "id": 26000064,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/c1rL3LO1U2D9-TkeFfAC18gP3AO8ztSwrcHMZplwL2Q.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/c1rL3LO1U2D9-TkeFfAC18gP3AO8ztSwrcHMZplwL2Q.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A ranged splasher with a knockback effect. High utility but can activate the opponent's King Tower.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 90,
+        "support": 70
+      }
+    }
+  },
+  "Fisherman": {
+    "name": "Fisherman",
+    "id": 26000061,
+    "maxLevel": 6,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/U2KZ3g0wyufcuA5P2Xrn3Z3lr1WiJmc5S0IWOZHgizQ.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Pulls enemy troops towards him and then pulls himself to enemy buildings. A high-skill defensive card.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "control_position": 100,
+        "tank_killer": 50,
+        "distraction": 80,
+        "mini_tank": 70
+      }
+    }
+  },
+  "Flying Machine": {
+    "name": "Flying Machine",
+    "id": 26000057,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/hzKNE3QwFcrSrDDRuVW3QY_OnrDPijSiIp-PsWgFevE.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A fast-moving, long-ranged air troop. Fragile but outputs consistent damage.",
+      "attributes": {
+        "card_type": "troop",
+        "transport": "air",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 85,
+        "secondary_win_con": 60
+      }
+    }
+  },
+  "Freeze": {
+    "name": "Freeze",
+    "id": 28000005,
+    "maxLevel": 9,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/I1M20_Zs_p_BS1NaNIVQjuMJkYI_1-ePtwYZahn0JXQ.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "Disables enemy troops and buildings in a wide area. Pairs effectively with offensive cards like Balloon or Hog Rider.",
+      "attributes": {
+        "card_type": "spell_utility",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "control_reset": 100,
+        "big_spell": 30
+      }
+    }
+  },
+  "Furnace": {
+    "name": "Furnace",
+    "id": 27000010,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/iqbDiG7yYRIzvCPXdt9zPb3IvMt7F7Gi4wIPnh2x4aI.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/iqbDiG7yYRIzvCPXdt9zPb3IvMt7F7Gi4wIPnh2x4aI.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A troop that periodically spawns Fire Spirits. Good for area clear, swarm control, and supporting a counter-push.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 80,
+        "swarm_clear": 85,
+        "secondary_win_con": 60
+      }
+    }
+  },
+  "Giant": {
+    "name": "Giant",
+    "id": 26000003,
+    "maxLevel": 12,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Axr4ox5_b7edmLsoHxBX3vmgijAIibuF6RImTbqLlXE.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A classic tanky win condition that targets buildings. Effective when supported by splash or high-damage troops.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "slow",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "win_condition": 90,
+        "distraction": 90,
+        "tank": 100
+      }
+    }
+  },
+  "Giant Skeleton": {
+    "name": "Giant Skeleton",
+    "id": 26000020,
+    "maxLevel": 9,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/0p0gd0XaVRu1Hb1iSG1hTYbz2AN6aEiZnhaAib5O8Z8.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A defensive powerhouse that drops a massive bomb upon death, clearing entire pushes.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "high"
+      },
+      "roles": {
+        "distraction": 80,
+        "swarm_clear": 50,
+        "tank_killer": 65,
+        "tank": 100
+      }
+    }
+  },
+  "Giant Snowball": {
+    "name": "Giant Snowball",
+    "id": 28000017,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/7MaJLa6hK9WN2_VIshuh5DIDfGwm0wEv98gXtAxLDPs.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/7MaJLa6hK9WN2_VIshuh5DIDfGwm0wEv98gXtAxLDPs.png"
+    },
+    "rarity": "common",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A cheap spell that slows and knocks back units in an area. Great utility for cycling.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "small_spell": 90,
+        "control_position": 70,
+        "control_reset": 40
+      }
+    }
+  },
+  "Goblin Barrel": {
+    "name": "Goblin Barrel",
+    "id": 28000004,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/CoZdp5PpsTH858l212lAMeJxVJ0zxv9V-f5xC8Bvj5g.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/CoZdp5PpsTH858l212lAMeJxVJ0zxv9V-f5xC8Bvj5g.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A primary win condition in 'bait' decks. Can be thrown directly onto enemy towers.",
+      "attributes": {
+        "card_type": "spell_deploy",
+        "targets": ["ground", "buildings"],
+        "range": "global",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "win_condition": 90,
+        "distraction": 30
+      }
+    }
+  },
+  "Goblin Cage": {
+    "name": "Goblin Cage",
+    "id": 27000012,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/vD24bBgK4rSq7wx5QEbuqChtPMRFviL_ep76GwQw1yA.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/vD24bBgK4rSq7wx5QEbuqChtPMRFviL_ep76GwQw1yA.png"
+    },
+    "rarity": "rare",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A defensive building that, when destroyed, releases a Goblin Brawler. A strong defensive troop.",
+      "attributes": {
+        "card_type": "building_defensive",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "stationary",
+        "cost_class": "low"
+      },
+      "roles": {
+        "distraction": 85,
+        "tank_killer": 75
+      }
+    }
+  },
+  "Goblin Curse": {
+    "name": "Goblin Curse",
+    "id": 28000024,
+    "maxLevel": 9,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/OQPfGgT5mHEUvPuKKt0plZT0PNtIjCqUgQ3Rm86dQ2k.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "An area-denial spell that deals damage over time and converts defeated troops into Goblins.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "cycle"
+      },
+      "roles": {
+        "support": 85,
+        "swarm_clear": 50,
+        "control_position": 0
+      }
+    }
+  },
+  "Goblin Demolisher": {
+    "name": "Goblin Demolisher",
+    "id": 26000095,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/KVVOgdn40xasFLYuQv8Go_U_LCV7wSG9q9eE1H7f3Qk.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A versatile troop that starts as a ground splasher and transforms into a fast, building-targeting unit below 50% health.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 80,
+        "distraction": 70,
+        "secondary_win_con": 65
+      }
+    }
+  },
+  "Goblin Drill": {
+    "name": "Goblin Drill",
+    "id": 27000013,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/eN2TKUYbih-26yBi0xy5LVFOA0zDftgDqxxnVfdIg1o.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/eN2TKUYbih-26yBi0xy5LVFOA0zDftgDqxxnVfdIg1o.png"
+    },
+    "rarity": "epic",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A building that spawns Goblins anywhere on the map, acting as a win condition.",
+      "attributes": {
+        "card_type": "building_spawner",
+        "targets": ["ground", "buildings"],
+        "range": "global",
+        "speed": "stationary",
+        "cost_class": "low"
+      },
+      "roles": {
+        "win_condition": 90,
+        "distraction": 70
+      }
+    }
+  },
+  "Goblin Gang": {
+    "name": "Goblin Gang",
+    "id": 26000041,
+    "maxLevel": 14,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/NHflxzVAQT4oAz7eDfdueqpictb5vrWezn1nuqFhE4w.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A versatile swarm of both ground Goblins and Spear Goblins. Good for defense and offense.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "air", "buildings"],
+        "range": "melee_short",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 50,
+        "tank_killer": 70,
+        "distraction": 85,
+        "bridge_spam": 75
+      }
+    }
+  },
+  "Goblin Giant": {
+    "name": "Goblin Giant",
+    "id": 26000060,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/SoW16cY3jXBwaTDvb39DkqiVsoFVaDWbzf5QBYphJrY.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/SoW16cY3jXBwaTDvb39DkqiVsoFVaDWbzf5QBYphJrY.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A tanky win condition with two Spear Goblins on its back, allowing it to deal with air units.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "high"
+      },
+      "roles": {
+        "win_condition": 85,
+        "tank": 90,
+        "support": 40
+      }
+    }
+  },
+  "Goblin Hut": {
+    "name": "Goblin Hut",
+    "id": 27000001,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/l8ZdzzNLcwB4u7ihGgxNFQOjCT_njFuAhZr7D6PRF7E.png"
+    },
+    "rarity": "rare",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A spawner building that periodically sends out Spear Goblins, providing chip damage and a defensive presence.",
+      "attributes": {
+        "card_type": ["building_spawner", "building_defensive"],
+        "targets": ["ground", "air", "buildings"],
+        "range": "n/a",
+        "speed": "stationary",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "support": 75,
+        "distraction": 70
+      }
+    }
+  },
+  "Goblin Machine": {
+    "name": "Goblin Machine",
+    "id": 26000096,
+    "maxLevel": 6,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/-iLlotr6GCFndL_1BSBqWBb6DnsHBhLerd5EblZDNfU.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A dual-threat troop: a tanky ground unit and a separate, powerful air-targeting rocket launcher on its back.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "secondary_win_con": 80,
+        "swarm_clear": 70,
+        "mini_tank": 80
+      }
+    }
+  },
+  "Goblins": {
+    "name": "Goblins",
+    "id": 26000002,
+    "maxLevel": 14,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/X_DQUye_OaS3QN6VC9CPw05Fit7wvSm3XegXIXKP--0.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A cheap ground swarm, excellent for surrounding and distracting units. High damage output if ignored.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "buildings"],
+        "range": "melee_short",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "distraction": 80,
+        "tank_killer": 85,
+        "cycle_card": 90
+      }
+    }
+  },
+  "Goblinstein": {
+    "name": "Goblinstein",
+    "id": 26000099,
+    "maxLevel": 4,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/mQ20B49dXdk7Nv0lMdLw175M3YvkSpN6KNnho8UKBd8.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A complex Champion that splits into two units and has a powerful 'Lightning Link' ability that deals area damage.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "champion": 100,
+        "support": 80,
+        "secondary_win_con": 70,
+        "control_reset": 60,
+        "tank": 85
+      }
+    }
+  },
+  "Golden Knight": {
+    "name": "Golden Knight",
+    "id": 26000074,
+    "maxLevel": 4,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/WJd207D0O1sN-l1FTb8P9KhYL2oF5jY26vRUfTUW3FQ.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A champion with a dashing ability that can chain between multiple ground units.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "champion": 100,
+        "bridge_spam": 90,
+        "swarm_clear": 85,
+        "mini_tank": 85
+      }
+    }
+  },
+  "Golem": {
+    "name": "Golem",
+    "id": 26000009,
+    "maxLevel": 9,
+    "elixirCost": 8,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/npdmCnET7jmVjJvjJQkFnNSNnDxYHDBigbvIAloFMds.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "The heaviest tank in the game. A powerful win condition that explodes upon death, spawning two Golemites.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "slow",
+        "cost_class": "high"
+      },
+      "roles": {
+        "win_condition": 95,
+        "tank": 100
+      }
+    }
+  },
+  "Graveyard": {
+    "name": "Graveyard",
+    "id": 28000010,
+    "maxLevel": 6,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Icp8BIyyfBTj1ncCJS7mb82SY7TPV-MAE-J2L2R48DI.png"
+    },
+    "rarity": "legendary",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A win condition spell that spawns Skeletons anywhere on the map. Powerful but requires a tank.",
+      "attributes": {
+        "card_type": "spell_deploy",
+        "targets": ["ground", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "win_condition": 90
+      }
+    }
+  },
+  "Guards": {
+    "name": "Guards",
+    "id": 26000025,
+    "maxLevel": 9,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/1ArKfLJxYo6_NU_S9cAeIrfbXqWH0oULVJXedxBXQlU.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Skeletons with shields, making them resistant to small spells. Excellent defensive swarm.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "buildings"],
+        "range": "melee_long",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "distraction": 90,
+        "tank_killer": 70
+      }
+    }
+  },
+  "Heal Spirit": {
+    "name": "Heal Spirit",
+    "id": 28000016,
+    "maxLevel": 12,
+    "elixirCost": 1,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/GITl06sa2nGRLPvboyXbGEv5E3I-wAwn1Eqa5esggbc.png"
+    },
+    "rarity": "rare",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A cheap cycle card that provides a burst of healing to surrounding troops.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 90,
+        "swarm_clear": 50
+      }
+    }
+  },
+  "Hog Rider": {
+    "name": "Hog Rider",
+    "id": 26000021,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A fast win condition that targets buildings. The cornerstone of many cycle and control decks.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "very_fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "win_condition": 95,
+        "bridge_spam": 80,
+        "distraction": 70
+      }
+    }
+  },
+  "Hunter": {
+    "name": "Hunter",
+    "id": 26000044,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/VNabB1WKnYtYRSG7X_FZfnZjQDHTBs9A96OGMFmecrA.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/VNabB1WKnYtYRSG7X_FZfnZjQDHTBs9A96OGMFmecrA.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A high-damage, close-range splash unit. Extremely effective as a tank killer and against air units like Balloon.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "tank_killer": 95,
+        "swarm_clear": 60
+      }
+    }
+  },
+  "Ice Golem": {
+    "name": "Ice Golem",
+    "id": 26000038,
+    "maxLevel": 12,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/r05cmpwV1o7i7FHodtZwW3fmjbXCW34IJCsDEV5cZC4.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A cheap mini-tank that only targets buildings. Upon death, it slows nearby enemies. Excellent for kiting and cycling.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "slow",
+        "cost_class": "low"
+      },
+      "roles": {
+        "distraction": 100,
+        "mini_tank": 90
+      }
+    }
+  },
+  "Ice Spirit": {
+    "name": "Ice Spirit",
+    "id": 26000030,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 1,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A very cheap cycle card that freezes a small area for a short duration.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "very_fast",
+        "cost_class": "cycle"
+      },
+      "roles": {
+        "control_reset": 85,
+        "distraction": 90
+      }
+    }
+  },
+  "Ice Wizard": {
+    "name": "Ice Wizard",
+    "id": 26000023,
+    "maxLevel": 6,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/W3dkw0HTw9n1jB-zbknY2w3wHuyuLxSRIAV5fUT1SEY.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A defensive specialist that slows both air and ground troops, reducing their movement and attack speed.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "control_position": 85,
+        "support": 80
+      }
+    }
+  },
+  "Inferno Dragon": {
+    "name": "Inferno Dragon",
+    "id": 26000037,
+    "maxLevel": 6,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/y5HDbKtTbWG6En6TGWU0xoVIGs1-iQpIP4HC-VM7u8A.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/y5HDbKtTbWG6En6TGWU0xoVIGs1-iQpIP4HC-VM7u8A.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A flying troop that locks onto a target, dealing ramping damage. The ultimate tank killer.",
+      "attributes": {
+        "card_type": "troop",
+        "transport": "air",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "tank_killer": 100
+      }
+    }
+  },
+  "Inferno Tower": {
+    "name": "Inferno Tower",
+    "id": 27000003,
+    "maxLevel": 12,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/GSHY_wrooMMLET6bG_WJB8redtwx66c4i80ipi4gYOM.png"
+    },
+    "rarity": "rare",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A defensive building that melts high-health units like Golem and P.E.K.K.A with its ramping damage beam.",
+      "attributes": {
+        "card_type": "building_defensive",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "tank_killer": 100
+      }
+    }
+  },
+  "Knight": {
+    "name": "Knight",
+    "id": 26000000,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A versatile and cheap mini-tank. 'Good stats for the cost.'",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "mini_tank": 100
+      }
+    }
+  },
+  "Lava Hound": {
+    "name": "Lava Hound",
+    "id": 26000029,
+    "maxLevel": 6,
+    "elixirCost": 7,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/unicRQ975sBY2oLtfgZbAI56ZvaWz7azj-vXTLxc0r8.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A flying tank that only targets buildings. Upon death, it splits into multiple Lava Pups. A primary win condition.",
+      "attributes": {
+        "card_type": "troop",
+        "transport": "air",
+        "targets": ["buildings"],
+        "range": "ranged",
+        "speed": "slow",
+        "cost_class": "high"
+      },
+      "roles": {
+        "win_condition": 90,
+        "tank": 100
+      }
+    }
+  },
+  "Lightning": {
+    "name": "Lightning",
+    "id": 28000007,
+    "maxLevel": 9,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/fpnESbYqe5GyZmaVVYe-SEu7tE0Kxh_HZyVigzvLjks.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A high-damage spell that hits up to three targets with the highest health in its radius. Great for clearing key defensive troops.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "high"
+      },
+      "roles": {
+        "big_spell": 95,
+        "control_reset": 100,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Little Prince": {
+    "name": "Little Prince",
+    "id": 26000093,
+    "maxLevel": 4,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/dY-gSseki6KBpkIG17safHH5YlB8SErFZO9OXbJxf9w.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A versatile champion with a special ability that summons a powerful Guardian.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "champion": 100,
+        "support": 90,
+        "mini_tank": 60,
+        "tank_killer": 80,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Lumberjack": {
+    "name": "Lumberjack",
+    "id": 26000035,
+    "maxLevel": 6,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/E6RWrnCuk13xMX5OE1EQtLEKTZQV6B78d00y8PlXt6Q.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/E6RWrnCuk13xMX5OE1EQtLEKTZQV6B78d00y8PlXt6Q.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A fast, high-damage troop that drops a Rage spell upon death. A strong offensive threat.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "very_fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "mini_tank": 75,
+        "tank_killer": 70,
+        "bridge_spam": 85,
+        "support": 80,
+        "swarm_clear": 60
+      }
+    }
+  },
+  "Magic Archer": {
+    "name": "Magic Archer",
+    "id": 26000062,
+    "maxLevel": 6,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Avli3W7BxU9HQ2SoLiXnBgGx25FoNXUSFm7OcAk68ek.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A long-ranged troop whose arrows pierce through multiple units, allowing for geometric tower damage.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "support": 80,
+        "swarm_clear": 90
+      }
+    }
+  },
+  "Mega Knight": {
+    "name": "Mega Knight",
+    "id": 26000055,
+    "maxLevel": 6,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 7,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A heavy tank that deals spawn and jump damage. Excellent at countering ground pushes and starting a counter-attack.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "high"
+      },
+      "roles": {
+        "tank": 85,
+        "swarm_clear": 95,
+        "bridge_spam": 70,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Mega Minion": {
+    "name": "Mega Minion",
+    "id": 26000039,
+    "maxLevel": 12,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/-T_e4YLbuhPBKbYnBwQfXgynNpp5eOIN_0RracYwL9c.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A robust, single-target flying troop. 'A Minion with armor.' Good defensive support.",
+      "attributes": {
+        "card_type": "troop",
+        "transport": "air",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 75,
+        "tank_killer": 50,
+        "mini_tank": 75
+      }
+    }
+  },
+  "Mighty Miner": {
+    "name": "Mighty Miner",
+    "id": 26000065,
+    "maxLevel": 4,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Cd9R56yraxTvJiD8xJ2qT2OdsHyh94FqOAarXpbyelo.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A champion that can switch lanes underground. A powerful tank killer and building threat.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "champion": 100,
+        "tank_killer": 100,
+        "mini_tank": 80,
+        "secondary_win_con": 70,
+        "swarm_clear": 60
+      }
+    }
+  },
+  "Miner": {
+    "name": "Miner",
+    "id": 26000032,
+    "maxLevel": 6,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Y4yWvdwBCg2FpAZgs8T09Gy34WOwpLZW-ttL52Ae8NE.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A versatile secondary win condition that can be deployed anywhere on the map. Great for taking out key units and chip damage.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "win_con": 90,
+        "mini_tank": 80,
+        "distraction": 75
+      }
+    }
+  },
+  "Mini P.E.K.K.A": {
+    "name": "Mini P.E.K.K.A",
+    "id": 26000018,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Fmltc4j3Ve9vO_xhHHPEO3PRP3SmU2oKp2zkZQHRZT4.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "High single-target damage dealer. 'Pancakes!' An excellent tank killer and threat card.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "tank_killer": 95,
+        "mini_tank": 70,
+        "bridge_spam": 80
+      }
+    }
+  },
+  "Minion Horde": {
+    "name": "Minion Horde",
+    "id": 26000022,
+    "maxLevel": 14,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Wyjq5l0IXHTkX9Rmpap6HaH08MvjbxFp1xBO9a47YSI.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A large swarm of flying troops. High damage output but extremely vulnerable to spells like Arrows.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "transport": "air",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "tank_killer": 90,
+        "secondary_win_con": 80,
+        "support": 80
+      }
+    }
+  },
+  "Minions": {
+    "name": "Minions",
+    "id": 26000005,
+    "maxLevel": 14,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/yHGpoEnmUWPGV_hBbhn-Kk-Bs838OjGzWzJJlQpQKQA.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A cheaper version of Minion Horde. Versatile air support and defense.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "transport": "air",
+        "targets": ["ground", "air", "buildings"],
+        "range": "melee_long",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 60,
+        "distraction": 60,
+        "tank_killer": 80
+      }
+    }
+  },
+  "Mirror": {
+    "name": "Mirror",
+    "id": 28000006,
+    "maxLevel": 9,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/wC6Cm9rKLEOk72zTsukVwxewKIoO4ZcMJun54zCPWvA.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A unique spell that re-plays the last card used for +1 Elixir. High skill, high versatility.",
+      "attributes": {
+        "card_type": "spell_utility",
+        "targets": [],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "n/a"
+      },
+      "roles": {
+        "support": 30
+      }
+    }
+  },
+  "Monk": {
+    "name": "Monk",
+    "id": 26000077,
+    "maxLevel": 4,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/2onG4t4-CxqwFVZAn6zpWxFz3_mG2ksSj4Q7zldo1SM.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A champion who can deflect projectiles with his ability, making him a powerful defensive unit.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "champion": 100,
+        "mini_tank": 90,
+        "control_position": 60
+      }
+    }
+  },
+  "Mortar": {
+    "name": "Mortar",
+    "id": 27000002,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/lPOSw6H7YOHq2miSCrf7ZDL3ANjhJdPPDYOTujdNrVE.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/lPOSw6H7YOHq2miSCrf7ZDL3ANjhJdPPDYOTujdNrVE.png"
+    },
+    "rarity": "common",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A defensive building that doubles as a win condition, lobbing explosive shells at a long range.",
+      "attributes": {
+        "card_type": "building_siege",
+        "targets": ["ground", "buildings"],
+        "range": "siege",
+        "speed": "stationary",
+        "cost_class": "low"
+      },
+      "roles": {
+        "win_condition": 85,
+        "swarm_clear": 80
+      }
+    }
+  },
+  "Mother Witch": {
+    "name": "Mother Witch",
+    "id": 26000083,
+    "maxLevel": 6,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/fO-Xah8XZkYKaSK9SCp3wnzwxtvIhun9NVY-zzte1Ng.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A support troop that curses and destroys enemy units, turning them into Cursed Hogs.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 80,
+        "swarm_clear": 60
+      }
+    }
+  },
+  "Musketeer": {
+    "name": "Musketeer",
+    "id": 26000014,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A reliable, high-damage air and ground support unit. A core component in many decks.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 90,
+        "tank_killer": 80
+      }
+    }
+  },
+  "Night Witch": {
+    "name": "Night Witch",
+    "id": 26000048,
+    "maxLevel": 6,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/NpCrXDEDBBJgNv9QrBAcJmmMFbS7pe3KCY8xJ5VB18A.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Spawns Bats over time. A powerful support troop for heavy tanks like Golem, though her death spawn has been reduced.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 85,
+        "tank_killer": 80
+      }
+    }
+  },
+  "P.E.K.K.A": {
+    "name": "P.E.K.K.A",
+    "id": 26000004,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 7,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/MlArURKhn_zWAZY-Xj1qIRKLVKquarG25BXDjUQajNs.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/MlArURKhn_zWAZY-Xj1qIRKLVKquarG25BXDjUQajNs.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A heavily armored, high-damage tank killer. Excellent on defense, slow but deadly on offense.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_long",
+        "speed": "slow",
+        "cost_class": "high"
+      },
+      "roles": {
+        "tank_killer": 100,
+        "tank": 90,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Phoenix": {
+    "name": "Phoenix",
+    "id": 26000087,
+    "maxLevel": 6,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/i0RoY1fs6ay7VAxyFEfZGIPnD002nAKcne9FtJsWBHM.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A flying troop that, upon death, revives from an egg if it's not destroyed. A resilient threat.",
+      "attributes": {
+        "card_type": "troop",
+        "transport": "air",
+        "targets": ["ground", "air", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "support": 85,
+        "mini_tank": 75,
+        "tank_killer": 70,
+        "swarm_clear": 60
+      }
+    }
+  },
+  "Poison": {
+    "name": "Poison",
+    "id": 28000009,
+    "maxLevel": 9,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/98HDkG2189yOULcVG9jz2QbJKtfuhH21DIrIjkOjxI8.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A wide-area spell that deals damage over time and slows units. Excellent for area denial and supporting win conditions like Graveyard.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "big_spell": 90,
+        "swarm_clear": 90,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Prince": {
+    "name": "Prince",
+    "id": 26000016,
+    "maxLevel": 9,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/3JntJV62aY0G1Qh6LIs-ek-0ayeYFY3VItpG7cb9I60.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A heavy-hitting ground troop with a charge mechanic that deals double damage. Strong against single targets.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_long",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "tank_killer": 85,
+        "secondary_win_con": 85,
+        "bridge_spam": 80,
+        "mini_tank": 75
+      }
+    }
+  },
+  "Princess": {
+    "name": "Princess",
+    "id": 26000026,
+    "maxLevel": 6,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/bAwMcqp9EKVIKH3ZLm_m0MqZFSG72zG-vKxpx8aKoVs.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A very long-ranged splash unit. Excellent for chip damage and baiting small spells.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "siege",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 90,
+        "support": 85,
+        "secondary_win_con": 85
+      }
+    }
+  },
+  "Rage": {
+    "name": "Rage",
+    "id": 28000002,
+    "maxLevel": 9,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/bGP21OOmcpHMJ5ZA79bHVV2D-NzPtDkvBskCNJb7pg0.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A cheap spell that increases the movement and attack speed of troops in its radius.",
+      "attributes": {
+        "card_type": "spell_utility",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "cycle"
+      },
+      "roles": {
+        "support": 90,
+        "swarm_clear": 80
+      }
+    }
+  },
+  "Ram Rider": {
+    "name": "Ram Rider",
+    "id": 26000051,
+    "maxLevel": 6,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/QaJyerT7f7oMyZ3Fv1glKymtLSvx7YUXisAulxl7zRI.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A building-targeting troop that throws a bola to snare and slow enemy units, making her a strong defensive and offensive threat.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "win_condition": 90,
+        "control_position": 85,
+        "bridge_spam": 80,
+        "distraction": 75
+      }
+    }
+  },
+  "Rascals": {
+    "name": "Rascals",
+    "id": 26000053,
+    "maxLevel": 14,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/KV48DfwVHKx9XCjzBdk3daT_Eb52Me4VgjVO7WctRc4.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A trio of troops: a tanky boy in the front and two ranged girls in the back. A versatile defensive and offensive card.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "mini_tank": 85,
+        "support": 75,
+        "tank_killer": 75
+      }
+    }
+  },
+  "Rocket": {
+    "name": "Rocket",
+    "id": 28000003,
+    "maxLevel": 12,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
+    },
+    "rarity": "rare",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "The highest damage spell in the game. Used to finish towers or eliminate heavy defensive units.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "slow",
+        "cost_class": "high"
+      },
+      "roles": {
+        "big_spell": 100,
+        "swarm_clear": 80,
+        "secondary_win_con": 90
+      }
+    }
+  },
+  "Royal Chef": {
+    "name": "Royal Chef",
+    "id": 159000004,
+    "maxLevel": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/CLxP2o0iX7q9peMkekI8Ki4DgWixra8L5aUbiAeBU9U.png"
+    },
+    "rarity": "legendary",
+    "type": "tower troops",
+    "labroyale_meta": {
+      "notes": "A long-ranged Tower Troop that periodically buffs an allied troop, increasing its level by 1.",
+      "attributes": {
+        "card_type": "tower_troop",
+        "targets": ["ground", "air"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "n/a"
+      },
+      "roles": {
+        "support": 100
+      }
+    }
+  },
+  "Royal Delivery": {
+    "name": "Royal Delivery",
+    "id": 28000018,
+    "maxLevel": 14,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/LPg7AGjGI3_xmi7gLLgGC50yKM1jJ2teWkZfoHJcIZo.png"
+    },
+    "rarity": "common",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A versatile spell that drops a Royal Recruit, dealing area damage upon landing. Excellent on defense.",
+      "attributes": {
+        "card_type": "spell_deploy",
+        "targets": ["ground", "air"],
+        "range": "restricted",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "small_spell": 80,
+        "swarm_clear": 90,
+        "mini_tank": 70
+      }
+    }
+  },
+  "Royal Ghost": {
+    "name": "Royal Ghost",
+    "id": 26000050,
+    "maxLevel": 6,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/3En2cz0ISQAaMTHY3hj3rTveFN2kJYq-H4VxvdJNvCM.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/3En2cz0ISQAaMTHY3hj3rTveFN2kJYq-H4VxvdJNvCM.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A stealthy troop that is invisible until he attacks, dealing area damage. Great for punishing misplaced units.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "swarm_clear": 80,
+        "mini_tank": 75,
+        "bridge_spam": 85
+      }
+    }
+  },
+  "Royal Giant": {
+    "name": "Royal Giant",
+    "id": 26000024,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/mnlRaNtmfpQx2e6mp70sLd0ND-pKPF70Cf87_agEKg4.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/mnlRaNtmfpQx2e6mp70sLd0ND-pKPF70Cf87_agEKg4.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A long-ranged win condition that targets buildings from a safe distance, outranging many defensive structures.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "ranged",
+        "speed": "slow",
+        "cost_class": "high"
+      },
+      "roles": {
+        "win_condition": 95,
+        "tank": 85
+      }
+    }
+  },
+  "Royal Hogs": {
+    "name": "Royal Hogs",
+    "id": 26000059,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/ASSQJG_MoVq9e81HZzo4bynMnyLNpNJMfSLb3hqydOw.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/ASSQJG_MoVq9e81HZzo4bynMnyLNpNJMfSLb3hqydOw.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A swarm of four fast, building-targeting hogs. Excellent for applying pressure in both lanes.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "very_fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "win_condition": 90,
+        "bridge_spam": 85
+      }
+    }
+  },
+  "Royal Recruits": {
+    "name": "Royal Recruits",
+    "id": 26000047,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 7,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/jcNyYGUiXXNz3kuz8NBkHNKNREQKraXlb_Ts7rhCIdM.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/jcNyYGUiXXNz3kuz8NBkHNKNREQKraXlb_Ts7rhCIdM.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A wide defensive line of shielded troops that spans the entire arena.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "high"
+      },
+      "roles": {
+        "distraction": 95,
+        "bridge_spam": 85,
+        "mini_tank": 80,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Rune Giant": {
+    "name": "Rune Giant",
+    "id": 26000101,
+    "maxLevel": 9,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/UogMnGHQXT-TOVXRxslKdAKXUPhqUvrD_hV9x8lbzdE.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A slow, tanky, building-targeting troop that periodically buffs the damage of up to 2 allied troops.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "slow",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "mini_tank": 85,
+        "support": 90,
+        "distraction": 80
+      }
+    }
+  },
+  "Skeleton Army": {
+    "name": "Skeleton Army",
+    "id": 26000012,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/fAOToOi1pRy7svN2xQS6mDkhQw2pj9m_17FauaNqyl4.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/fAOToOi1pRy7svN2xQS6mDkhQw2pj9m_17FauaNqyl4.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A large ground swarm that can quickly overwhelm single-target units. Very vulnerable to small spells.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground"],
+        "range": "melee_short",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "tank_killer": 90,
+        "distraction": 100
+      }
+    }
+  },
+  "Skeleton Barrel": {
+    "name": "Skeleton Barrel",
+    "id": 26000056,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/vCB4DWCcrGbTkarjcOiVz4aNDx6GWLm0yUepg9E1MGo.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/vCB4DWCcrGbTkarjcOiVz4aNDx6GWLm0yUepg9E1MGo.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A flying container that drops a swarm of Skeletons upon reaching a target or being destroyed.",
+      "attributes": {
+        "card_type": "troop",
+        "transport": "air",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "win_condition": 85,
+        "distraction": 75,
+        "bridge_spam": 70
+      }
+    }
+  },
+  "Skeleton Dragons": {
+    "name": "Skeleton Dragons",
+    "id": 26000080,
+    "maxLevel": 14,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/qPOtg9uONh47_NLxGhhFc_ww9PlZ6z3Ry507q1NZUXs.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Two fragile, flying splashers. A good, cheaper alternative to a single Baby Dragon.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "transport": "air",
+        "targets": ["ground", "air"],
+        "range": "ranged",
+        "speed": "fast",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 80,
+        "support": 70,
+        "tank_killer": 70
+      }
+    }
+  },
+  "Skeleton King": {
+    "name": "Skeleton King",
+    "id": 26000069,
+    "maxLevel": 4,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/dCd69_wN9f8DxwuqOGtR4QgWhHIPIaTNxZ1e23RzAAc.png"
+    },
+    "rarity": "champion",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A champion whose ability consumes souls to summon a swarm of Skeletons.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "champion": 100,
+        "mini_tank": 85,
+        "swarm_clear": 75,
+        "bridge_spam": 70,
+        "secondary_win_con": 65
+      }
+    }
+  },
+  "Skeletons": {
+    "name": "Skeletons",
+    "id": 26000010,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 1,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/oO7iKMU5m0cdxhYPZA3nWQiAUh2yoGgdThLWB1rVSec.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/oO7iKMU5m0cdxhYPZA3nWQiAUh2yoGgdThLWB1rVSec.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Extremely cheap ground swarm, offering immense value for kiting, distracting, and cycling.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "buildings"],
+        "range": "melee_short",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "distraction": 100
+      }
+    }
+  },
+  "Sparky": {
+    "name": "Sparky",
+    "id": 26000033,
+    "maxLevel": 6,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/2GKMkBrArZXgQxf2ygFjDs4VvGYPbx8F6Lj_68iVhIM.png"
+    },
+    "rarity": "legendary",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "High-risk, high-reward unit that charges up a devastating area damage blast. Can be reset by stuns.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "ranged",
+        "speed": "slow",
+        "cost_class": "high"
+      },
+      "roles": {
+        "tank_killer": 100,
+        "swarm_clear": 90,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Spear Goblins": {
+    "name": "Spear Goblins",
+    "id": 26000019,
+    "maxLevel": 14,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/FSDFotjaXidI4ku_WFpVCTWS1hKGnFh1sxX0lxM43_E.png"
+    },
+    "rarity": "common",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "Cheap ranged attackers that can target both air and ground units. Good for chip damage and cycling.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "distraction": 70,
+        "support": 60,
+        "bridge_spam": 50,
+        "tank_killer": 40
+      }
+    }
+  },
+  "Spirit Empress": {
+    "name": "Spirit Empress",
+    "id": 28000025,
+    "maxLevel": 6,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/MWWBZqiQeRBXSqEITVMj46nO_uCIUsqBidvUw9K2twY.png"
+    },
+    "rarity": "legendary",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A versatile Legendary that can be deployed as either a high-damage air troop or a high-damage ground troop depending on Elixir cost.",
+      "attributes": {
+        "card_type": "troop",
+        "transport": "air",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "high"
+      },
+      "roles": {
+        "tank_killer": 90,
+        "support": 85,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Suspicious Bush": {
+    "name": "Suspicious Bush",
+    "id": 26000097,
+    "maxLevel": 12,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/vqTzGAjseQv9F5rf4tsFWeocvg0dyPw1j_nB1cmDZfI.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A low-health, building-targeting troop that is invisible until it reaches its target or is defeated, spawning two Bush Goblins.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "bridge_spam": 85,
+        "distraction": 60,
+        "secondary_win_con": 80
+      }
+    }
+  },
+  "Tesla": {
+    "name": "Tesla",
+    "id": 27000006,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/OiwnGrxFMNiHetYEerE-UZt0L_uYNzFY7qV_CA_OxR4.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/OiwnGrxFMNiHetYEerE-UZt0L_uYNzFY7qV_CA_OxR4.png"
+    },
+    "rarity": "common",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A defensive building that hides underground when idle. It attacks both air and ground units with high speed.",
+      "attributes": {
+        "card_type": "building_defensive",
+        "targets": ["ground", "air"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "low"
+      },
+      "roles": {
+        "tank_killer": 80,
+        "swarm_clear": 50
+      }
+    }
+  },
+  "The Log": {
+    "name": "The Log",
+    "id": 28000011,
+    "maxLevel": 6,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
+    },
+    "rarity": "legendary",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A cheap spell that rolls across the arena, damaging ground troops and knocking them back. Excellent for ground control.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "buildings"],
+        "range": "restricted",
+        "speed": "fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "small_spell": 100,
+        "control_position": 90,
+        "swarm_clear": 90
+      }
+    }
+  },
+  "Three Musketeers": {
+    "name": "Three Musketeers",
+    "id": 26000028,
+    "maxLevel": 12,
+    "elixirCost": 9,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/_J2GhbkX3vswaFk1wG-dopwiHyNc_YiPhwroiKF3Mek.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A high-risk, high-reward card that deploys three powerful and tankier Musketeers, now capable of surviving Fireball and dealing melee damage.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "high"
+      },
+      "roles": {
+        "win_condition": 100,
+        "tank_killer": 95,
+        "support": 90
+      }
+    }
+  },
+  "Tombstone": {
+    "name": "Tombstone",
+    "id": 27000009,
+    "maxLevel": 12,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/LjSfSbwQfkZuRJY4pVxKspZ-a0iM5KAhU8w-a_N5Z7Y.png"
+    },
+    "rarity": "rare",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A cheap spawner building that periodically releases Skeletons. An excellent distraction and defensive building.",
+      "attributes": {
+        "card_type": "building_spawner",
+        "targets": ["ground"],
+        "range": "n/a",
+        "speed": "stationary",
+        "cost_class": "low"
+      },
+      "roles": {
+        "distraction": 95
+      }
+    }
+  },
+  "Tornado": {
+    "name": "Tornado",
+    "id": 28000012,
+    "maxLevel": 9,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/QJB-QK1QJHdw4hjpAwVSyZBozc2ZWAR9pQ-SMUyKaT0.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A high-skill spell that pulls all enemy troops to its center, enabling king tower activations and splash combos.",
+      "attributes": {
+        "card_type": "spell_utility",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "control_position": 100
+      }
+    }
+  },
+  "Tower Princess": {
+    "name": "Tower Princess",
+    "id": 159000000,
+    "maxLevel": 14,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Nzo5Gjbh7NG6O3Hyu7ev54Pu5zK7vDMR2fbpGdVsS64.png"
+    },
+    "rarity": "common",
+    "type": "tower troops",
+    "labroyale_meta": {
+      "notes": "The standard Tower Troop with a consistent damage output against single targets.",
+      "attributes": {
+        "card_type": "tower_troop",
+        "targets": ["ground", "air"],
+        "range": "ranged",
+        "speed": "stationary",
+        "cost_class": "n/a"
+      },
+      "roles": {
+        "support": 100
+      }
+    }
+  },
+  "Valkyrie": {
+    "name": "Valkyrie",
+    "id": 26000011,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/0lIoYf3Y_plFTzo95zZL93JVxpfb3MMgFDDhgSDGU9A.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/0lIoYf3Y_plFTzo95zZL93JVxpfb3MMgFDDhgSDGU9A.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A durable mini-tank that deals 360-degree splash damage to ground units. The ultimate swarm killer.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "buildings"],
+        "range": "melee_medium",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "mini_tank": 90,
+        "swarm_clear": 100,
+        "distraction": 85
+      }
+    }
+  },
+  "Vines": {
+    "name": "Vines",
+    "id": 28000026,
+    "maxLevel": 9,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/V5sJlPuo2WBRtirJ1lGEPJA4NvQ0KPwFeMrpxLX5z_8.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A spell that traps up to three of the highest-health enemy air troops, freezing them and allowing ground units to attack them.",
+      "attributes": {
+        "card_type": "spell_utility",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "control_reset": 95,
+        "tank_killer": 70,
+        "small_spell": 80
+      }
+    }
+  },
+  "Void": {
+    "name": "Void",
+    "id": 28000023,
+    "maxLevel": 9,
+    "elixirCost": 3,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/BykyeWDqzn4PlHSszu3NbrXT1mHxW2EA8vHbQGR5LDE.png"
+    },
+    "rarity": "epic",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A unique spell that creates a damaging void, dealing more damage the longer a troop stays inside.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "small_spell": 85,
+        "tank_killer": 80
+      }
+    }
+  },
+  "Wall Breakers": {
+    "name": "Wall Breakers",
+    "id": 26000058,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/_xPphEfC8eEwFNrfU3cMQG9-f5JaLQ31ARCA7l3XtW4.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/_xPphEfC8eEwFNrfU3cMQG9-f5JaLQ31ARCA7l3XtW4.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A pair of fast, cheap, building-targeting units that deal high damage. Excellent for bait and pressure.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["buildings"],
+        "range": "melee_short",
+        "speed": "very_fast",
+        "cost_class": "low"
+      },
+      "roles": {
+        "win_condition": 80,
+        "bridge_spam": 90,
+        "distraction": 80
+      }
+    }
+  },
+  "Witch": {
+    "name": "Witch",
+    "id": 26000007,
+    "maxLevel": 9,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/cfwk1vzehVyHC-uloEIH6NOI0hOdofCutR5PyhIgO6w.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/cfwk1vzehVyHC-uloEIH6NOI0hOdofCutR5PyhIgO6w.png"
+    },
+    "rarity": "epic",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A ranged splasher that periodically spawns Skeletons. A strong support unit, especially against ground swarms.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 75,
+        "support": 85,
+        "tank_killer": 80,
+        "secondary_win_con": 80,
+        "distraction": 80
+      }
+    }
+  },
+  "Wizard": {
+    "name": "Wizard",
+    "id": 26000017,
+    "maxLevel": 12,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 5,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/Mej7vnv4H_3p_8qPs_N6_GKahy6HDr7pU7i9eTHS84U.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/Mej7vnv4H_3p_8qPs_N6_GKahy6HDr7pU7i9eTHS84U.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A high-damage splash unit that targets both air and ground. Powerful but fragile for his cost.",
+      "attributes": {
+        "card_type": "troop",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "medium"
+      },
+      "roles": {
+        "swarm_clear": 95,
+        "support": 80,
+        "secondary_win_con": 60
+      }
+    }
+  },
+  "X-Bow": {
+    "name": "X-Bow",
+    "id": 27000008,
+    "maxLevel": 9,
+    "elixirCost": 6,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/zVQ9Hme1hlj9Dc6e1ORl9xWwglcSrP7ejow5mAhLUJc.png"
+    },
+    "rarity": "epic",
+    "type": "buildings",
+    "labroyale_meta": {
+      "notes": "A siege building that can lock onto enemy towers from your side of the arena. A powerful but high-skill win condition.",
+      "attributes": {
+        "card_type": "building_siege",
+        "targets": ["ground", "buildings"],
+        "range": "siege",
+        "speed": "stationary",
+        "cost_class": "high"
+      },
+      "roles": {
+        "win_condition": 90,
+        "tank_killer": 70
+      }
+    }
+  },
+  "Zap": {
+    "name": "Zap",
+    "id": 28000008,
+    "maxLevel": 14,
+    "maxEvolutionLevel": 1,
+    "elixirCost": 2,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/7dxh2-yCBy1x44GrBaL29vjqnEEeJXHEAlsi5g6D1eY.png",
+      "evolutionMedium": "https://api-assets.clashroyale.com/cardevolutions/300/7dxh2-yCBy1x44GrBaL29vjqnEEeJXHEAlsi5g6D1eY.png"
+    },
+    "rarity": "common",
+    "type": "spells",
+    "labroyale_meta": {
+      "notes": "A cheap, instant spell that briefly stuns and damages units. Excellent for resetting charges and clearing small swarms.",
+      "attributes": {
+        "card_type": "spell_damage",
+        "targets": ["ground", "air", "buildings"],
+        "range": "global",
+        "speed": "instant",
+        "cost_class": "low"
+      },
+      "roles": {
+        "small_spell": 95,
+        "control_reset": 80,
+        "swarm_clear": 75
+      }
+    }
+  },
+  "Zappies": {
+    "name": "Zappies",
+    "id": 26000052,
+    "maxLevel": 12,
+    "elixirCost": 4,
+    "iconUrls": {
+      "medium": "https://api-assets.clashroyale.com/cards/300/QZfHRpLRmutZbCr5fpLnTpIp89vLI6NrAwzGZ8tHEc4.png"
+    },
+    "rarity": "rare",
+    "type": "troops",
+    "labroyale_meta": {
+      "notes": "A trio of units that can permanently stun-lock a single target if placed correctly. Strong defensive utility.",
+      "attributes": {
+        "card_type": "troop_swarm",
+        "targets": ["ground", "air", "buildings"],
+        "range": "ranged",
+        "speed": "medium",
+        "cost_class": "low"
+      },
+      "roles": {
+        "control_reset": 90,
+        "support": 80
+      }
+    }
+  }
+}

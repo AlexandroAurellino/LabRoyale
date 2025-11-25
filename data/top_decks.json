@@ -1,0 +1,9552 @@
+[
+  [
+    "Giant Snowball",
+    "Ice Wizard",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "Tornado",
+    "X-Bow"
+  ],
+  [
+    "Fireball",
+    "Giant",
+    "Knight",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Tornado",
+    "Vines",
+    "Wizard"
+  ],
+  [
+    "Barbarian Barrel",
+    "Earthquake",
+    "Giant Snowball",
+    "Hog Rider",
+    "Inferno Tower",
+    "Mega Minion",
+    "Royal Recruits",
+    "Spirit Empress"
+  ],
+  [
+    "Dark Prince",
+    "Giant Snowball",
+    "Goblin Barrel",
+    "Golden Knight",
+    "Princess",
+    "Rascals",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Goblin Cage",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Ice Spirit",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Balloon",
+    "Electro Dragon",
+    "Fireball",
+    "Lava Hound",
+    "Skeleton Dragons",
+    "Tombstone",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Golden Knight",
+    "Hunter",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Earthquake",
+    "Firecracker",
+    "Hog Rider",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Electro Wizard",
+    "Golden Knight",
+    "Lumberjack",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Goblinstein",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Ram Rider",
+    "Skeletons",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Mother Witch",
+    "Skeleton Army",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Minions",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Graveyard",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Valkyrie",
+    "Vines",
+    "Wizard"
+  ],
+  [
+    "Baby Dragon",
+    "Battle Healer",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Valkyrie",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Goblinstein",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Royal Delivery",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Balloon",
+    "Bomb Tower",
+    "Executioner",
+    "Knight",
+    "Miner",
+    "Skeletons",
+    "Tornado",
+    "Zap"
+  ],
+  [
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Mother Witch",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Ice Wizard",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Valkyrie",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Bandit",
+    "Battle Ram",
+    "Executioner",
+    "Golden Knight",
+    "Heal Spirit",
+    "Royal Ghost",
+    "Spirit Empress"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Furnace",
+    "Goblin Hut",
+    "Graveyard",
+    "Poison",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Freeze",
+    "Giant",
+    "Minion Horde",
+    "Minions",
+    "Skeleton Army",
+    "Skeletons"
+  ],
+  [
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Mother Witch",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Hog Rider",
+    "Ice Wizard",
+    "P.E.K.K.A",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Bandit",
+    "Battle Ram",
+    "Cannon Cart",
+    "Electro Wizard",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Giant",
+    "Executioner",
+    "Goblin Cage",
+    "Guards",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Balloon",
+    "Fireball",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Skeleton Dragons",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Electro Spirit",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Heal Spirit",
+    "Ice Spirit",
+    "Mirror",
+    "Skeletons",
+    "Zap"
+  ],
+  [
+    "Bats",
+    "Cannon",
+    "Fireball",
+    "Hog Rider",
+    "Ice Golem",
+    "Rascals",
+    "Skeletons",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Golem",
+    "Minions",
+    "Prince",
+    "Valkyrie",
+    "Vines",
+    "Witch",
+    "Zappies"
+  ],
+  [
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Guards",
+    "Hog Rider",
+    "Monk",
+    "The Log",
+    "Wizard"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bandit",
+    "Barbarians",
+    "Battle Ram",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Royal Ghost"
+  ],
+  [
+    "Berserker",
+    "Boss Bandit",
+    "Furnace",
+    "Ice Spirit",
+    "Skeletons",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Giant",
+    "Goblin Hut",
+    "Lightning",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Elite Barbarians",
+    "Executioner",
+    "Freeze",
+    "Hog Rider",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Zap"
+  ],
+  [
+    "Cannon",
+    "Fire Spirit",
+    "Fireball",
+    "Goblin Drill",
+    "Mighty Miner",
+    "Skeletons",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons"
+  ],
+  [
+    "Electro Wizard",
+    "Giant Snowball",
+    "Golden Knight",
+    "Mega Knight",
+    "Poison",
+    "Ram Rider",
+    "Royal Ghost",
+    "Spirit Empress"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minion Horde",
+    "Skeleton Army",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Earthquake",
+    "Firecracker",
+    "Hog Rider",
+    "Ice Golem",
+    "Ice Spirit",
+    "Mini P.E.K.K.A",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Dart Goblin",
+    "Guards",
+    "Mother Witch",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Electro Giant",
+    "Electro Spirit",
+    "Golden Knight",
+    "Inferno Dragon",
+    "P.E.K.K.A",
+    "Rage",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Dark Prince",
+    "Furnace",
+    "Goblin Hut",
+    "Goblins",
+    "Graveyard",
+    "Poison"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Fireball",
+    "Giant Skeleton",
+    "Goblin Curse",
+    "Hunter",
+    "Minion Horde",
+    "Mirror",
+    "Royal Hogs",
+    "Skeleton Army"
+  ],
+  [
+    "Arrows",
+    "Bandit",
+    "Battle Ram",
+    "Golden Knight",
+    "Heal Spirit",
+    "Musketeer",
+    "Royal Ghost",
+    "Spirit Empress"
+  ],
+  [
+    "Berserker",
+    "Electro Spirit",
+    "Giant Snowball",
+    "Lightning",
+    "Little Prince",
+    "Mega Knight",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Mother Witch",
+    "Tombstone",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Balloon",
+    "Lava Hound",
+    "Mega Minion",
+    "Tombstone",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomber",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Magic Archer",
+    "Miner",
+    "Spear Goblins",
+    "Tornado",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Bomber",
+    "Fireball",
+    "Golem",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Skeleton Army",
+    "Zap"
+  ],
+  [
+    "Cannon Cart",
+    "Goblin Curse",
+    "Goblin Gang",
+    "Minion Horde",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "The Log"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Knight",
+    "Rage",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Bomber",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Firecracker",
+    "Guards",
+    "Hog Rider",
+    "Mighty Miner"
+  ],
+  [
+    "Archer Queen",
+    "Bandit",
+    "Electro Spirit",
+    "Giant Snowball",
+    "Lightning",
+    "Mega Knight",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Rocket",
+    "Skeleton Dragons",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bats",
+    "Firecracker",
+    "Mega Knight",
+    "Miner",
+    "Royal Ghost",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Electro Spirit",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Fireball",
+    "Ice Spirit",
+    "Knight",
+    "Skeletons",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Barbarian Barrel",
+    "Golden Knight",
+    "Heal Spirit",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons",
+    "Three Musketeers"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Dart Goblin",
+    "Fireball",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeletons"
+  ],
+  [
+    "Dart Goblin",
+    "Miner",
+    "Minion Horde",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Bandit",
+    "Elixir Collector",
+    "Ice Golem",
+    "Miner",
+    "Minion Horde",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Heal Spirit",
+    "Hunter",
+    "Ice Golem",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Three Musketeers"
+  ],
+  [
+    "Battle Ram",
+    "Dark Prince",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Bandit",
+    "Fireball",
+    "Magic Archer",
+    "Minions",
+    "P.E.K.K.A",
+    "Ram Rider",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Executioner",
+    "Goblin Hut",
+    "Graveyard",
+    "Ice Spirit",
+    "Knight",
+    "Poison"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarians",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Lumberjack",
+    "Tornado"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Fireball",
+    "Inferno Dragon",
+    "Mega Knight",
+    "Ram Rider",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Fireball",
+    "Fisherman",
+    "Mother Witch",
+    "Royal Recruits",
+    "Skeleton King",
+    "Zappies"
+  ],
+  [
+    "Berserker",
+    "Bomber",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Lightning",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King"
+  ],
+  [
+    "Boss Bandit",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Princess",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Freeze",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Valkyrie",
+    "Wizard"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Goblin Hut",
+    "Rascals",
+    "Rocket",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Ice Wizard",
+    "Inferno Tower",
+    "Miner",
+    "Poison",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Skeletons"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Vines",
+    "Witch",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Golem",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Valkyrie",
+    "Zappies"
+  ],
+  [
+    "Goblin Gang",
+    "Inferno Tower",
+    "Miner",
+    "Minion Horde",
+    "Princess",
+    "Skeleton Army",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Dark Prince",
+    "Giant",
+    "Minion Horde",
+    "Skeleton Army",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Elixir Collector",
+    "Golden Knight",
+    "Heal Spirit",
+    "Minions",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Three Musketeers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Guards",
+    "Lightning",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Rascals",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Fire Spirit",
+    "Firecracker",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Ice Wizard",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Firecracker",
+    "Hog Rider",
+    "Monk",
+    "Skeletons"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Fireball",
+    "Lava Hound",
+    "Minions",
+    "Tombstone",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Flying Machine",
+    "Goblin Cage",
+    "Goblin Demolisher",
+    "Hog Rider",
+    "Royal Ghost",
+    "Royal Recruits",
+    "Zappies"
+  ],
+  [
+    "Bomber",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Knight",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Dark Prince",
+    "Executioner",
+    "Giant",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Tornado",
+    "Zap"
+  ],
+  [
+    "Dart Goblin",
+    "Fireball",
+    "Goblin Drill",
+    "Inferno Tower",
+    "Skeleton Army",
+    "Skeleton King",
+    "Tornado",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Lightning",
+    "Lumberjack",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Electro Wizard",
+    "Fireball",
+    "Goblin Barrel",
+    "Hog Rider",
+    "Inferno Tower",
+    "Skeleton Army",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Bomber",
+    "Cannon",
+    "Electro Spirit",
+    "Lava Hound",
+    "Skeletons",
+    "The Log",
+    "Vines"
+  ],
+  [
+    "Ice Spirit",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Skeletons",
+    "Spirit Empress",
+    "The Log"
+  ],
+  [
+    "Bomber",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Knight",
+    "Monk",
+    "Rage",
+    "Three Musketeers"
+  ],
+  [
+    "Dart Goblin",
+    "Electro Spirit",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Inferno Tower",
+    "Knight",
+    "Princess",
+    "The Log"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Skeleton King",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Dark Prince",
+    "Electro Wizard",
+    "Little Prince",
+    "Lumberjack",
+    "Mega Knight",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Electro Spirit",
+    "Hog Rider",
+    "Ice Golem",
+    "Lightning",
+    "Musketeer",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Elixir Collector",
+    "Golden Knight",
+    "Hunter",
+    "Ice Golem",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Miner",
+    "Mortar",
+    "Skeleton King",
+    "Spear Goblins"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dark Prince",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Lumberjack",
+    "Skeleton Dragons",
+    "Tornado"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Ice Spirit",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Rascals",
+    "Royal Ghost",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Fireball",
+    "Goblin Cage",
+    "Lava Hound",
+    "Minions",
+    "Skeletons",
+    "Spirit Empress",
+    "Valkyrie"
+  ],
+  [
+    "Bomber",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Guards",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Poison",
+    "Tesla"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Lightning",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Fireball",
+    "Firecracker",
+    "Goblin Gang",
+    "Mighty Miner",
+    "Royal Recruits",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Archers",
+    "Fireball",
+    "Ice Spirit",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Cannon Cart",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Lightning",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton King",
+    "Witch"
+  ],
+  [
+    "Arrows",
+    "Berserker",
+    "Executioner",
+    "Fireball",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Inferno Tower",
+    "Rocket"
+  ],
+  [
+    "Cannon Cart",
+    "Fireball",
+    "Goblin Gang",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Spear Goblins"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Golden Knight",
+    "Hunter",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Berserker",
+    "Goblin Hut",
+    "Miner",
+    "Phoenix",
+    "Poison",
+    "Skeleton Army",
+    "Skeleton King",
+    "Wall Breakers"
+  ],
+  [
+    "Archers",
+    "Bats",
+    "Giant Snowball",
+    "Goblin Gang",
+    "Miner",
+    "Mortar",
+    "Rascals",
+    "Skeleton Barrel"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Skeleton Army",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Dark Prince",
+    "Executioner",
+    "Lightning",
+    "Royal Giant",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Bats",
+    "Freeze",
+    "Giant Skeleton",
+    "Ice Wizard",
+    "Inferno Dragon",
+    "Skeleton Army"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Balloon",
+    "Fireball",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Skeleton Dragons",
+    "Tombstone",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Electro Spirit",
+    "Mighty Miner",
+    "Skeleton Barrel",
+    "Skeletons",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Ice Spirit",
+    "Rocket",
+    "Royal Delivery",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Cage",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Royal Ghost",
+    "Royal Hogs"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Elixir Collector",
+    "Golden Knight",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Fireball",
+    "Goblin Cage",
+    "Lava Hound",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Skeletons",
+    "Spirit Empress",
+    "Vines"
+  ],
+  [
+    "Goblin Gang",
+    "Ice Wizard",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Executioner",
+    "Giant Snowball",
+    "Guards",
+    "Inferno Dragon",
+    "Lightning",
+    "Mega Knight",
+    "Ram Rider"
+  ],
+  [
+    "Cannon",
+    "Little Prince",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Archers",
+    "Arrows",
+    "Bandit",
+    "Mega Knight",
+    "Minions",
+    "Prince",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Golden Knight",
+    "Lumberjack",
+    "Magic Archer",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Executioner",
+    "Giant",
+    "Goblinstein",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Sparky",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Little Prince",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Freeze",
+    "Inferno Dragon",
+    "Knight",
+    "Tornado"
+  ],
+  [
+    "Archers",
+    "Electro Spirit",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Skeleton Army",
+    "Skeleton King"
+  ],
+  [
+    "Bomber",
+    "Executioner",
+    "Golem",
+    "Lightning",
+    "Minions",
+    "Night Witch",
+    "Skeleton Army",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Executioner",
+    "Freeze",
+    "Graveyard",
+    "P.E.K.K.A",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Dark Prince",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Mother Witch",
+    "Night Witch",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fisherman",
+    "Hunter",
+    "Lightning",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Cannon",
+    "Graveyard",
+    "Ice Wizard",
+    "Knight",
+    "Poison",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Monk",
+    "Royal Giant",
+    "Skeletons"
+  ],
+  [
+    "Balloon",
+    "Giant Snowball",
+    "Ice Golem",
+    "Ice Spirit",
+    "Lumberjack",
+    "Minions",
+    "Musketeer",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Musketeer",
+    "Skeleton Army"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Goblinstein",
+    "Ice Wizard",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Miner",
+    "Poison",
+    "Skeletons",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Fireball",
+    "Little Prince",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Giant",
+    "Knight",
+    "Lightning",
+    "Tesla",
+    "Tornado"
+  ],
+  [
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Firecracker",
+    "Guards",
+    "Hog Rider",
+    "Mighty Miner",
+    "The Log"
+  ],
+  [
+    "Dart Goblin",
+    "Minions",
+    "Mother Witch",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Giant",
+    "Heal Spirit",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Rage",
+    "Sparky",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Battle Ram",
+    "Boss Bandit",
+    "Cannon Cart",
+    "Electro Spirit",
+    "Mother Witch",
+    "Rage",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Fireball",
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Tornado",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Berserker",
+    "Bomber",
+    "Electro Spirit",
+    "Freeze",
+    "Knight",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Bowler",
+    "Freeze",
+    "Graveyard",
+    "Guards",
+    "Inferno Tower",
+    "Musketeer",
+    "Valkyrie"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Cannon",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Poison",
+    "Skeletons",
+    "Spear Goblins"
+  ],
+  [
+    "Golden Knight",
+    "Guards",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Mother Witch",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Electro Spirit",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Knight",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Dart Goblin",
+    "Guards",
+    "Mother Witch",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Battle Ram",
+    "Dark Prince",
+    "Electro Spirit",
+    "Elixir Collector",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Berserker",
+    "Dart Goblin",
+    "Electro Spirit",
+    "Goblin Barrel",
+    "Poison",
+    "Tesla",
+    "The Log",
+    "Valkyrie"
+  ],
+  [
+    "Bandit",
+    "Dark Prince",
+    "Giant Snowball",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Princess",
+    "Rascals",
+    "Rocket"
+  ],
+  [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Guards",
+    "Inferno Tower",
+    "Miner",
+    "Night Witch",
+    "Zap"
+  ],
+  [
+    "Goblin Demolisher",
+    "Goblin Drill",
+    "Goblin Hut",
+    "Knight",
+    "Magic Archer",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Cannon",
+    "Electro Spirit",
+    "Miner",
+    "Poison",
+    "Skeletons",
+    "Valkyrie"
+  ],
+  [
+    "Dart Goblin",
+    "Electro Spirit",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Skeletons",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Ice Wizard",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Skeleton King"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Elixir Collector",
+    "Golden Knight",
+    "Heal Spirit",
+    "Minions",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Golden Knight",
+    "Ice Wizard",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Fireball",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeletons",
+    "Valkyrie"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bats",
+    "Dart Goblin",
+    "Fireball",
+    "Goblin Gang",
+    "Miner",
+    "Mortar",
+    "Rascals"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Fireball",
+    "Freeze",
+    "Goblin Gang",
+    "Hog Rider",
+    "Inferno Tower",
+    "Valkyrie"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Fireball",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Bomb Tower",
+    "Hunter",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Fireball",
+    "Golden Knight",
+    "Minions",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Giant",
+    "Goblin Cage",
+    "Guards",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Bomber",
+    "Electro Spirit",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Ice Spirit",
+    "Ice Wizard",
+    "Mortar",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Barrel"
+  ],
+  [
+    "Executioner",
+    "Hog Rider",
+    "Lightning",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Dark Prince",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Royal Giant",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Elixir Collector",
+    "Ice Golem",
+    "Miner",
+    "Minion Horde",
+    "Royal Ghost",
+    "Skeletons",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Bats",
+    "Fireball",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minion Horde",
+    "Skeleton Army",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Cannon Cart",
+    "Fireball",
+    "Guards",
+    "Ice Wizard",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Mirror",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Bats",
+    "Bomber",
+    "Freeze",
+    "Giant",
+    "Minions",
+    "Skeletons"
+  ],
+  [
+    "Bomb Tower",
+    "Giant Snowball",
+    "Graveyard",
+    "Guards",
+    "Knight",
+    "Little Prince",
+    "Poison",
+    "Rascals"
+  ],
+  [
+    "Battle Ram",
+    "Boss Bandit",
+    "Electro Wizard",
+    "Fireball",
+    "Magic Archer",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Bomber",
+    "Goblinstein",
+    "Golem",
+    "Guards",
+    "Lightning",
+    "Night Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Flying Machine",
+    "Goblin Hut",
+    "Golden Knight",
+    "Ice Wizard",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Vines"
+  ],
+  [
+    "Earthquake",
+    "Electro Spirit",
+    "Firecracker",
+    "Hog Rider",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "The Log"
+  ],
+  [
+    "Ice Spirit",
+    "Ice Wizard",
+    "Mortar",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Ice Spirit",
+    "Mortar",
+    "Rocket",
+    "Skeletons",
+    "Spear Goblins",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Furnace",
+    "Giant Snowball",
+    "Goblin Hut",
+    "Graveyard",
+    "Knight",
+    "Mega Minion",
+    "Poison"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Flying Machine",
+    "Goblin Cage",
+    "Golden Knight",
+    "Royal Hogs",
+    "Royal Recruits",
+    "Zappies"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Ice Spirit",
+    "Princess",
+    "Rocket",
+    "Skeletons",
+    "Spear Goblins",
+    "The Log"
+  ],
+  [
+    "Cannon",
+    "Goblin Curse",
+    "Ice Spirit",
+    "Miner",
+    "Minions",
+    "Rage",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Inferno Tower",
+    "Poison"
+  ],
+  [
+    "Boss Bandit",
+    "Electro Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Princess",
+    "Rascals",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Bomber",
+    "Golem",
+    "Lightning",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Skeleton Army"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Fisherman",
+    "Furnace",
+    "Mother Witch",
+    "Royal Giant",
+    "Skeleton King",
+    "Tombstone"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Monk",
+    "Royal Giant"
+  ],
+  [
+    "Arrows",
+    "Fireball",
+    "Firecracker",
+    "Guards",
+    "Mighty Miner",
+    "Royal Recruits",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Giant",
+    "Knight",
+    "Mini P.E.K.K.A",
+    "Rage",
+    "Sparky",
+    "Tornado",
+    "Vines",
+    "Wizard"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Inferno Dragon",
+    "Lumberjack",
+    "Tornado"
+  ],
+  [
+    "Bomb Tower",
+    "Magic Archer",
+    "Miner",
+    "Spear Goblins",
+    "The Log",
+    "Tornado",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Goblin Gang",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton King",
+    "Spirit Empress"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Giant Snowball",
+    "Knight",
+    "Poison",
+    "Rascals",
+    "Royal Ghost",
+    "Spirit Empress"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Ram Rider",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Dart Goblin",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Skeletons",
+    "Suspicious Bush",
+    "The Log"
+  ],
+  [
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Golden Knight",
+    "Inferno Tower",
+    "Royal Delivery",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Bomb Tower",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Heal Spirit",
+    "Tornado"
+  ],
+  [
+    "Bomb Tower",
+    "Dart Goblin",
+    "Guards",
+    "Poison",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Vines"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Electro Spirit",
+    "Ice Spirit",
+    "Mirror",
+    "Royal Delivery",
+    "Skeletons",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Bats",
+    "Freeze",
+    "Giant",
+    "Minion Horde",
+    "Minions",
+    "Skeletons"
+  ],
+  [
+    "Bowler",
+    "Freeze",
+    "Graveyard",
+    "Ice Wizard",
+    "Inferno Dragon",
+    "Knight",
+    "Phoenix",
+    "Tornado"
+  ],
+  [
+    "Balloon",
+    "Giant Skeleton",
+    "Hunter",
+    "Ice Golem",
+    "Miner",
+    "Minions",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Elixir Golem",
+    "Goblin Cage",
+    "Monk",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Dark Prince",
+    "Electro Wizard",
+    "Giant Snowball",
+    "Lightning",
+    "P.E.K.K.A"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Electro Wizard",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Giant"
+  ],
+  [
+    "Bomber",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Ice Spirit",
+    "Inferno Tower",
+    "Knight",
+    "Princess",
+    "The Log"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Goblin Gang",
+    "Knight",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Balloon",
+    "Electro Dragon",
+    "Fireball",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Rocket",
+    "Skeleton Army",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Dark Prince",
+    "Fireball",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Musketeer",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Minions",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Electro Spirit",
+    "Fisherman",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "The Log",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Executioner",
+    "Giant Skeleton",
+    "Goblin Drill",
+    "Golden Knight",
+    "Royal Ghost",
+    "Tornado",
+    "Zappies"
+  ],
+  [
+    "Bomber",
+    "Cannon",
+    "Electro Giant",
+    "Fire Spirit",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Giant Skeleton",
+    "Goblin Drill",
+    "Golden Knight",
+    "Magic Archer",
+    "Royal Ghost",
+    "Tornado",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Ice Spirit",
+    "Lightning",
+    "Mighty Miner",
+    "Minions",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Earthquake",
+    "Giant Snowball",
+    "Hog Rider",
+    "Hunter",
+    "Ice Spirit",
+    "Knight",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Golem",
+    "Ice Wizard",
+    "Lightning",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Skeleton Army",
+    "Valkyrie"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Monk",
+    "Royal Ghost",
+    "Royal Giant",
+    "The Log"
+  ],
+  [
+    "Berserker",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Skeletons",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Freeze",
+    "Inferno Dragon",
+    "Lumberjack",
+    "Tornado"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Electro Wizard",
+    "Fireball",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Skeleton Dragons",
+    "Zap"
+  ],
+  [
+    "Berserker",
+    "Fireball",
+    "Heal Spirit",
+    "Lumberjack",
+    "Monk",
+    "Mother Witch",
+    "Royal Ghost",
+    "Spirit Empress"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Minions",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Dark Prince",
+    "Electro Giant",
+    "Goblin Cage",
+    "Lightning",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Golden Knight",
+    "Heal Spirit",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Fisherman",
+    "Mother Witch",
+    "Royal Giant",
+    "Skeleton Army",
+    "Skeleton King",
+    "Zappies"
+  ],
+  [
+    "Bats",
+    "Goblin Gang",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Princess",
+    "Royal Hogs",
+    "The Log",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Bats",
+    "Hog Rider",
+    "Ice Wizard",
+    "Miner",
+    "Minions",
+    "Vines"
+  ],
+  [
+    "Bandit",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Golden Knight",
+    "Heal Spirit",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Giant",
+    "Goblin Hut",
+    "Lightning",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Electro Giant",
+    "Electro Spirit",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Lightning",
+    "P.E.K.K.A",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Firecracker",
+    "Hog Rider",
+    "Inferno Tower",
+    "Miner",
+    "Minion Horde",
+    "Minions",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Archer Queen",
+    "Fireball",
+    "Ice Spirit",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Goblin Gang",
+    "Mega Knight",
+    "Minions",
+    "Prince",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Bomber",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Mighty Miner",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Furnace",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Battle Ram",
+    "Electro Spirit",
+    "Mega Knight",
+    "Mother Witch",
+    "Prince",
+    "Royal Ghost",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Executioner",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Tornado",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Guards",
+    "Knight",
+    "Minions",
+    "Mortar",
+    "Poison",
+    "Skeleton Barrel"
+  ],
+  [
+    "Battle Healer",
+    "Bomb Tower",
+    "Bomber",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Fireball",
+    "Inferno Dragon",
+    "Rage"
+  ],
+  [
+    "Bats",
+    "Bomb Tower",
+    "Fireball",
+    "Knight",
+    "Miner",
+    "Spear Goblins",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Executioner",
+    "Golden Knight",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Earthquake",
+    "Executioner",
+    "Fire Spirit",
+    "Royal Delivery",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Berserker",
+    "Bomber",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Poison",
+    "Royal Delivery",
+    "Skeletons",
+    "Tesla"
+  ],
+  [
+    "Battle Ram",
+    "Electro Wizard",
+    "Fireball",
+    "Golden Knight",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Earthquake",
+    "Electro Giant",
+    "Hunter",
+    "Inferno Dragon",
+    "Minions",
+    "Phoenix",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Rocket",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Hog Rider",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bandit",
+    "Battle Ram",
+    "Heal Spirit",
+    "Lumberjack",
+    "Royal Ghost",
+    "Spirit Empress"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Ice Spirit",
+    "Miner",
+    "Poison",
+    "Skeletons",
+    "Valkyrie"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Lightning",
+    "Lumberjack",
+    "Mega Minion",
+    "Night Witch",
+    "Tornado"
+  ],
+  [
+    "Electro Wizard",
+    "Fireball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Magic Archer",
+    "Mega Knight",
+    "Ram Rider",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Fisherman",
+    "Giant Skeleton",
+    "Mother Witch",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeleton Army",
+    "Zappies"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Electro Wizard",
+    "Fireball",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Skeleton Dragons",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Archer Queen",
+    "Electro Spirit",
+    "Fireball",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Barbarians",
+    "Berserker",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Monk",
+    "Rage",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Dark Prince",
+    "Goblin Giant",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Mother Witch",
+    "Sparky",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Rascals",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Electro Spirit",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Knight",
+    "Princess",
+    "Rocket",
+    "Tesla",
+    "The Log"
+  ],
+  [
+    "Dark Prince",
+    "Elixir Collector",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Rage",
+    "Vines",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Giant Snowball",
+    "Guards",
+    "Inferno Dragon",
+    "Mega Knight",
+    "Poison",
+    "Ram Rider"
+  ],
+  [
+    "Fireball",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Inferno Tower",
+    "Knight",
+    "Princess",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Giant Snowball",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Skeleton Dragons",
+    "Valkyrie"
+  ],
+  [
+    "Cannon",
+    "Fireball",
+    "Hog Rider",
+    "Ice Golem",
+    "Ice Spirit",
+    "Musketeer",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Earthquake",
+    "Executioner",
+    "Fire Spirit",
+    "Hog Rider",
+    "P.E.K.K.A",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Archers",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Monk",
+    "Rage",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Electro Spirit",
+    "Firecracker",
+    "Hog Rider",
+    "Ice Golem",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Fire Spirit",
+    "Knight",
+    "Little Prince",
+    "Mortar",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Bomber",
+    "Dark Prince",
+    "Electro Wizard",
+    "Graveyard",
+    "P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Ice Golem",
+    "Monk",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bats",
+    "Cannon",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Miner",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Flying Machine",
+    "Giant Skeleton",
+    "Mirror",
+    "Mother Witch",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Zappies"
+  ],
+  [
+    "Hunter",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Goblin Hut",
+    "Graveyard",
+    "Knight",
+    "Poison",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bowler",
+    "Cannon",
+    "Electro Giant",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Cannon",
+    "Ice Spirit",
+    "Little Prince",
+    "Rocket",
+    "Royal Delivery",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Golem",
+    "Ice Wizard",
+    "Lightning",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Skeleton Army"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Ice Spirit",
+    "Miner",
+    "Poison",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Furnace",
+    "Hog Rider",
+    "Mighty Miner",
+    "Skeletons"
+  ],
+  [
+    "Archer Queen",
+    "Ice Spirit",
+    "Rocket",
+    "Royal Delivery",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeleton Army",
+    "Skeleton King",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golden Knight",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Ram Rider",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Firecracker",
+    "Goblin Gang",
+    "Mighty Miner",
+    "Royal Recruits",
+    "Skeleton Barrel",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Lightning",
+    "Lumberjack",
+    "Night Witch",
+    "Prince",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Dark Prince",
+    "Elixir Collector",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Rage",
+    "Zap"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Cannon",
+    "Ice Spirit",
+    "Miner",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Cage",
+    "Ice Wizard",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Goblin Cage",
+    "Lava Hound",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Spirit Empress",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Fire Spirit",
+    "Hog Rider",
+    "Rocket",
+    "The Log",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Electro Wizard",
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Tornado",
+    "Zap"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Hog Rider",
+    "Ice Spirit",
+    "Skeletons"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Furnace",
+    "Golden Knight",
+    "P.E.K.K.A",
+    "Ram Rider",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Cannon",
+    "Executioner",
+    "Guards",
+    "Miner",
+    "Tornado",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Electro Wizard",
+    "Fireball",
+    "Golden Knight",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Cannon",
+    "Ice Spirit",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Elixir Golem",
+    "Fire Spirit",
+    "Mirror",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Lumberjack",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Goblinstein",
+    "Lightning",
+    "Mortar",
+    "Musketeer",
+    "Skeleton Barrel"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Barbarians",
+    "Electro Spirit",
+    "Lightning",
+    "Mega Minion",
+    "Royal Giant",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Firecracker",
+    "Guards",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minion Horde",
+    "Mirror",
+    "Skeleton Army",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Battle Ram",
+    "Fireball",
+    "Goblin Gang",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Skeleton Army"
+  ],
+  [
+    "Arrows",
+    "Firecracker",
+    "Guards",
+    "Mighty Miner",
+    "Minions",
+    "Royal Recruits",
+    "Suspicious Bush",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Hog Rider",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Electro Wizard",
+    "Fireball",
+    "Lumberjack",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Guards",
+    "Little Prince",
+    "Poison",
+    "Royal Ghost"
+  ],
+  [
+    "Cannon Cart",
+    "Guards",
+    "Lightning",
+    "Mortar",
+    "Mother Witch",
+    "Royal Ghost",
+    "Skeleton King",
+    "Witch"
+  ],
+  [
+    "Dark Prince",
+    "Electro Spirit",
+    "Miner",
+    "Rocket",
+    "Royal Delivery",
+    "Skeletons",
+    "Tesla",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Furnace",
+    "Giant Snowball",
+    "Ram Rider",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Dart Goblin",
+    "Electro Spirit",
+    "Ice Spirit",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Bandit",
+    "Goblin Drill",
+    "Goblin Hut",
+    "Little Prince",
+    "Poison",
+    "Royal Ghost",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Executioner",
+    "Freeze",
+    "Graveyard",
+    "Inferno Dragon",
+    "Inferno Tower",
+    "Mighty Miner",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Princess",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Cannon",
+    "Earthquake",
+    "Executioner",
+    "Hog Rider",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Lava Hound",
+    "Miner",
+    "Minion Horde",
+    "Minions",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Goblin Gang",
+    "Goblinstein",
+    "Ice Wizard",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Goblin Hut",
+    "Graveyard",
+    "Poison",
+    "Valkyrie",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Arrows",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Electro Spirit",
+    "Goblin Barrel",
+    "Knight",
+    "Rocket",
+    "Skeletons"
+  ],
+  [
+    "Archers",
+    "Arrows",
+    "Cannon Cart",
+    "Guards",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Skeleton King"
+  ],
+  [
+    "Berserker",
+    "Dart Goblin",
+    "Mother Witch",
+    "Royal Hogs",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Skeletons",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Bats",
+    "Bomber",
+    "Freeze",
+    "Giant",
+    "Minions",
+    "Skeleton Army"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Barbarian Barrel",
+    "Freeze",
+    "Ice Wizard",
+    "Lumberjack",
+    "P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Hog Rider",
+    "Lightning",
+    "P.E.K.K.A",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Cage",
+    "Goblinstein",
+    "Graveyard",
+    "Guards",
+    "Ice Wizard",
+    "Poison",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Hog Rider",
+    "Minion Horde",
+    "Minions",
+    "Royal Giant",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblinstein",
+    "Guards",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Elixir Collector",
+    "Hunter",
+    "Ice Golem",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Bomber",
+    "Cannon",
+    "Earthquake",
+    "Monk",
+    "Poison",
+    "Royal Giant",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bats",
+    "Golem",
+    "Lightning",
+    "Night Witch",
+    "Skeleton King",
+    "Tornado"
+  ],
+  [
+    "Dark Prince",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Rascals",
+    "Rocket",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "The Log"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Fireball",
+    "Minions",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Rage",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Goblin Cage",
+    "Lava Hound",
+    "Lightning",
+    "Minions",
+    "Skeletons",
+    "Spirit Empress",
+    "Valkyrie"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Bats",
+    "Bomb Tower",
+    "Giant Snowball",
+    "Knight",
+    "Little Prince",
+    "Miner"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Fireball",
+    "Guards",
+    "Lava Hound",
+    "Mega Minion",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Bandit",
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Giant Snowball",
+    "Lightning",
+    "P.E.K.K.A",
+    "Ram Rider"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Goblin Hut",
+    "Graveyard",
+    "Ice Spirit",
+    "Knight",
+    "Poison",
+    "Witch"
+  ],
+  [
+    "Bomber",
+    "Electro Spirit",
+    "Fireball",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Hut",
+    "Rascals",
+    "Royal Ghost",
+    "Royal Hogs"
+  ],
+  [
+    "Cannon",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Princess",
+    "Rocket",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Goblinstein",
+    "Magic Archer",
+    "Miner",
+    "Skeletons",
+    "Tornado",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Giant",
+    "Goblin Hut",
+    "Knight",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Ice Spirit",
+    "Little Prince",
+    "Miner",
+    "Mortar",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Executioner",
+    "Hog Rider",
+    "P.E.K.K.A",
+    "Skeletons",
+    "Spirit Empress",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Skeleton Dragons",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Golden Knight",
+    "Heal Spirit",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Guards",
+    "Magic Archer",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Fisherman",
+    "Goblin Hut",
+    "Inferno Dragon",
+    "Knight",
+    "Lava Hound",
+    "Lightning",
+    "Mother Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bats",
+    "Bomb Tower",
+    "Mighty Miner",
+    "Miner",
+    "Poison",
+    "Spear Goblins",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Rascals",
+    "Rocket",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Suspicious Bush"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Ice Spirit",
+    "Miner",
+    "Rocket",
+    "Royal Delivery",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Ice Spirit",
+    "Inferno Tower",
+    "Knight",
+    "Princess",
+    "Rocket",
+    "The Log"
+  ],
+  [
+    "Bomber",
+    "Fireball",
+    "Giant",
+    "Lumberjack",
+    "Mega Minion",
+    "Prince",
+    "Rage",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Ice Spirit",
+    "Inferno Tower",
+    "Rocket",
+    "Skeleton Barrel"
+  ],
+  [
+    "Barbarian Barrel",
+    "Giant Snowball",
+    "Goblin Demolisher",
+    "Goblin Drill",
+    "Knight",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Graveyard",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Skeleton Army",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Bomber",
+    "Boss Bandit",
+    "Earthquake",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Mother Witch",
+    "Royal Hogs",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Skeletons",
+    "Vines"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Ram Rider"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Vines"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Electro Wizard",
+    "Fireball",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King"
+  ],
+  [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Guards",
+    "Musketeer",
+    "Night Witch"
+  ],
+  [
+    "Balloon",
+    "Bowler",
+    "Electro Dragon",
+    "Freeze",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Lumberjack",
+    "Tornado"
+  ],
+  [
+    "Fireball",
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Vines",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Heal Spirit",
+    "Prince",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fisherman",
+    "Monk",
+    "Royal Ghost",
+    "Royal Giant",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Freeze",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Skeleton Dragons",
+    "Valkyrie"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Guards",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Giant",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Bats",
+    "Clone",
+    "Flying Machine",
+    "Lava Hound",
+    "Lumberjack",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Berserker",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Mighty Miner",
+    "Skeleton Barrel",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Fireball",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Skeleton Barrel",
+    "Skeletons"
+  ],
+  [
+    "Cannon",
+    "Mighty Miner",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeletons",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Furnace",
+    "Graveyard",
+    "Guards",
+    "Ice Wizard",
+    "Knight",
+    "Poison"
+  ],
+  [
+    "Battle Ram",
+    "Cannon Cart",
+    "Electro Wizard",
+    "Golden Knight",
+    "Heal Spirit",
+    "Lumberjack",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Goblinstein",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Bowler",
+    "Freeze",
+    "Inferno Dragon",
+    "Knight",
+    "Lumberjack",
+    "Tornado"
+  ],
+  [
+    "Battle Ram",
+    "Electro Spirit",
+    "Fireball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Magic Archer",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Firecracker",
+    "Giant",
+    "Giant Snowball",
+    "Mini P.E.K.K.A",
+    "Musketeer",
+    "Sparky",
+    "Tornado",
+    "Zap"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Electro Dragon",
+    "Freeze",
+    "Ice Wizard",
+    "Lumberjack",
+    "P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Dark Prince",
+    "Giant",
+    "Graveyard",
+    "Minion Horde",
+    "Musketeer",
+    "Skeleton Army",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Archers",
+    "Fire Spirit",
+    "Knight",
+    "Mortar",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Dark Prince",
+    "Goblin Cage",
+    "Golem",
+    "Ice Wizard",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Electro Spirit",
+    "Executioner",
+    "Hog Rider",
+    "Knight",
+    "P.E.K.K.A",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Bandit",
+    "Boss Bandit",
+    "Heal Spirit",
+    "Magic Archer",
+    "Mother Witch",
+    "Royal Ghost",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Ice Golem",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Executioner",
+    "Graveyard",
+    "Guards",
+    "Ice Spirit",
+    "Knight",
+    "Poison",
+    "Tesla"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Ice Wizard",
+    "Lightning",
+    "Night Witch",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Ice Spirit",
+    "Princess",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Furnace",
+    "Lightning",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Golden Knight",
+    "Heal Spirit",
+    "Hunter",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Three Musketeers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Golden Knight",
+    "Heal Spirit",
+    "Hunter",
+    "Ice Golem",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Three Musketeers"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "The Log",
+    "Witch"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Cannon Cart",
+    "Giant Skeleton",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Miner",
+    "Mortar"
+  ],
+  [
+    "Bomber",
+    "Earthquake",
+    "Electro Spirit",
+    "Furnace",
+    "Giant",
+    "Lightning",
+    "Mega Minion",
+    "Rage"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Fireball",
+    "Guards",
+    "Knight",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel"
+  ],
+  [
+    "Bats",
+    "Cannon Cart",
+    "Fireball",
+    "Goblin Gang",
+    "Miner",
+    "Mortar",
+    "Spear Goblins",
+    "The Log"
+  ],
+  [
+    "Cannon",
+    "Earthquake",
+    "Executioner",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Executioner",
+    "Goblins",
+    "Hog Rider",
+    "Ice Spirit",
+    "Rocket",
+    "The Log",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Goblin Gang",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton King",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Bomber",
+    "Fireball",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Skeletons",
+    "Tesla"
+  ],
+  [
+    "Balloon",
+    "Fireball",
+    "Lava Hound",
+    "Mega Minion",
+    "Skeleton Dragons",
+    "Tombstone",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Cannon Cart",
+    "Golden Knight",
+    "Lumberjack",
+    "Magic Archer",
+    "Minions",
+    "Royal Ghost"
+  ],
+  [
+    "Fireball",
+    "Lava Hound",
+    "Minions",
+    "Skeleton Army",
+    "Spirit Empress",
+    "Tombstone",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Fireball",
+    "Little Prince",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Bandit",
+    "Cannon",
+    "Electro Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Minions",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Bowler",
+    "Graveyard",
+    "Ice Wizard",
+    "Poison",
+    "Skeletons",
+    "Tesla",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Goblin Hut",
+    "Miner",
+    "Minions",
+    "Mother Witch",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Earthquake",
+    "Fire Spirit",
+    "Royal Delivery",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Dart Goblin",
+    "Fireball",
+    "Goblin Gang",
+    "Mighty Miner",
+    "Royal Recruits",
+    "Suspicious Bush",
+    "Wall Breakers"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Lumberjack",
+    "Mega Knight",
+    "Minions",
+    "Prince",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Lightning",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Dark Prince",
+    "Elixir Collector",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Rage",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Barbarians",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Skeleton Dragons",
+    "Zap"
+  ],
+  [
+    "Fireball",
+    "Fisherman",
+    "Mother Witch",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "The Log",
+    "Zappies"
+  ],
+  [
+    "Firecracker",
+    "Knight",
+    "Mortar",
+    "Rocket",
+    "Skeletons",
+    "Spear Goblins",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Giant Snowball",
+    "Golden Knight",
+    "Mega Knight",
+    "Minions",
+    "Ram Rider",
+    "Spirit Empress",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Goblin Hut",
+    "Graveyard",
+    "Knight",
+    "Poison",
+    "Tornado",
+    "Witch"
+  ],
+  [
+    "Dart Goblin",
+    "Fireball",
+    "Ice Spirit",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "The Log"
+  ],
+  [
+    "Electro Wizard",
+    "Goblin Hut",
+    "Mighty Miner",
+    "Miner",
+    "Poison",
+    "Royal Ghost",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarians",
+    "Giant",
+    "Graveyard",
+    "Sparky",
+    "Tornado",
+    "Vines",
+    "Wizard",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Tornado",
+    "Vines",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Furnace",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Royal Ghost"
+  ],
+  [
+    "Elixir Golem",
+    "Executioner",
+    "Goblin Curse",
+    "Night Witch",
+    "Rage",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Barbarians",
+    "Lava Hound",
+    "Miner",
+    "Minion Horde",
+    "Minions",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Golden Knight",
+    "Mother Witch",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Balloon",
+    "Bats",
+    "Bomber",
+    "Electro Spirit",
+    "Giant Snowball",
+    "Ice Golem",
+    "Inferno Tower",
+    "Miner"
+  ],
+  [
+    "Freeze",
+    "Hog Rider",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Princess",
+    "Skeletons",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Electro Spirit",
+    "Firecracker",
+    "Hog Rider",
+    "Lightning",
+    "Mighty Miner",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Golden Knight",
+    "Heal Spirit",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Freeze",
+    "Giant Snowball",
+    "Lumberjack",
+    "Royal Ghost",
+    "Skeleton Dragons",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King"
+  ],
+  [
+    "Cannon",
+    "Ice Spirit",
+    "Knight",
+    "Little Prince",
+    "Miner",
+    "Rocket",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Royal Ghost",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Mother Witch",
+    "Royal Ghost",
+    "Sparky",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Firecracker",
+    "Knight",
+    "Mega Minion",
+    "Mortar",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Goblinstein",
+    "Graveyard",
+    "Guards",
+    "Ice Wizard",
+    "Knight",
+    "Poison"
+  ],
+  [
+    "Cannon",
+    "Knight",
+    "Little Prince",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Barrel"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Elixir Collector",
+    "Golden Knight",
+    "Heal Spirit",
+    "Lumberjack",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Fireball",
+    "Giant",
+    "Golden Knight",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Vines",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Berserker",
+    "Bomber",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golden Knight",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Dark Prince",
+    "Elixir Collector",
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Rage",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Bomb Tower",
+    "Executioner",
+    "Fire Spirit",
+    "Goblin Drill",
+    "Golden Knight",
+    "Poison",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Bomber",
+    "Fire Spirit",
+    "Fireball",
+    "Goblin Drill",
+    "Inferno Tower",
+    "Skeleton Army",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Archers",
+    "Electro Spirit",
+    "Fireball",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Barbarians",
+    "Bomber",
+    "Fireball",
+    "Fisherman",
+    "Golem",
+    "Mother Witch",
+    "Night Witch",
+    "Skeleton King"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Lumberjack",
+    "Skeleton Dragons",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Three Musketeers",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Goblin Drill",
+    "Goblin Gang",
+    "Inferno Dragon",
+    "Mega Knight",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Ice Wizard",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King"
+  ],
+  [
+    "Battle Ram",
+    "Boss Bandit",
+    "Dark Prince",
+    "Ice Wizard",
+    "Skeletons",
+    "Spirit Empress",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Dark Prince",
+    "Ice Spirit",
+    "Miner",
+    "Rocket",
+    "Royal Delivery",
+    "Skeletons",
+    "Tesla",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Executioner",
+    "Golden Knight",
+    "P.E.K.K.A",
+    "Ram Rider",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Goblin Hut",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Lumberjack",
+    "Minions",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Battle Ram",
+    "Cannon Cart",
+    "Golden Knight",
+    "Heal Spirit",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Goblinstein",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Sparky",
+    "Vines",
+    "Wizard"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Goblin Machine",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bandit",
+    "Barbarians",
+    "Battle Ram",
+    "Fireball",
+    "Heal Spirit",
+    "Royal Ghost"
+  ],
+  [
+    "Fireball",
+    "Goblin Cage",
+    "Lava Hound",
+    "Minions",
+    "Skeletons",
+    "Spirit Empress",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Berserker",
+    "Executioner",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Electro Wizard",
+    "Executioner",
+    "Inferno Dragon",
+    "Miner",
+    "Tornado",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Tornado",
+    "Witch"
+  ],
+  [
+    "Baby Dragon",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Skeleton Dragons",
+    "Valkyrie",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Fisherman",
+    "Giant Skeleton",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Giant",
+    "Zappies"
+  ],
+  [
+    "Freeze",
+    "Hog Rider",
+    "Knight",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Princess",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Boss Bandit",
+    "Cannon Cart",
+    "Dark Prince",
+    "Giant Snowball",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Princess",
+    "Rascals"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Executioner",
+    "Fisherman",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "Vines"
+  ],
+  [
+    "Bats",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Mega Knight",
+    "Prince",
+    "Princess",
+    "Royal Giant",
+    "Skeleton Army"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Mighty Miner",
+    "Poison",
+    "Rascals",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Fireball",
+    "Knight",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeletons"
+  ],
+  [
+    "Electro Wizard",
+    "Executioner",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Skeleton Army",
+    "Sparky",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Earthquake",
+    "Electro Spirit",
+    "Firecracker",
+    "Hog Rider",
+    "Mighty Miner",
+    "Skeletons",
+    "Tesla"
+  ],
+  [
+    "Golden Knight",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Mother Witch",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Fireball",
+    "Giant Snowball",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Minions",
+    "Valkyrie"
+  ],
+  [
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Guards",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "The Log",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minion Horde",
+    "Rage",
+    "Skeleton Army",
+    "Sparky"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Minions",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Dark Prince",
+    "Earthquake",
+    "Electro Dragon",
+    "Electro Spirit",
+    "Executioner",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Electro Wizard",
+    "Fireball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Mega Knight",
+    "Ram Rider"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Electro Wizard",
+    "Fireball",
+    "Magic Archer",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Balloon",
+    "Bomber",
+    "Fireball",
+    "Giant Snowball",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Minions",
+    "Skeleton Army"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Golden Knight",
+    "Heal Spirit",
+    "Hunter",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Electro Spirit",
+    "Executioner",
+    "Monk",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Rage",
+    "Royal Giant",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Firecracker",
+    "Guards",
+    "Mighty Miner",
+    "Rocket",
+    "Royal Delivery",
+    "Royal Hogs",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Mortar",
+    "Poison",
+    "Rascals",
+    "Skeleton Barrel",
+    "Spear Goblins"
+  ],
+  [
+    "Bomb Tower",
+    "Earthquake",
+    "Giant Skeleton",
+    "Hog Rider",
+    "Royal Delivery",
+    "Royal Ghost",
+    "The Log",
+    "Wizard"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Goblin Cage",
+    "Golden Knight",
+    "Golem",
+    "Ice Wizard",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Goblin Hut",
+    "Lightning",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarians",
+    "Battle Healer",
+    "Berserker",
+    "Elixir Collector",
+    "Golem",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Electro Spirit",
+    "Golden Knight",
+    "Hunter",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Bomber",
+    "Dark Prince",
+    "Giant",
+    "Lightning",
+    "Minions",
+    "Prince",
+    "Rage",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Cannon",
+    "Electro Giant",
+    "Knight",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Electro Spirit",
+    "Fisherman",
+    "Hunter",
+    "Rage",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Firecracker",
+    "Fisherman",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Bowler",
+    "Executioner",
+    "Freeze",
+    "Golden Knight",
+    "Graveyard",
+    "Inferno Dragon",
+    "Tornado",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Electro Wizard",
+    "Goblin Drill",
+    "Golden Knight",
+    "Magic Archer",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Fireball",
+    "Giant",
+    "Golden Knight",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Tornado",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Balloon",
+    "Boss Bandit",
+    "Goblin Curse",
+    "Mega Knight",
+    "P.E.K.K.A",
+    "Rage",
+    "Void",
+    "Wizard"
+  ],
+  [
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Firecracker",
+    "Hog Rider",
+    "Mighty Miner",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Battle Ram",
+    "Dark Prince",
+    "Electro Spirit",
+    "Electro Wizard",
+    "Lightning",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Zap"
+  ],
+  [
+    "Berserker",
+    "Fireball",
+    "Fisherman",
+    "P.E.K.K.A",
+    "Rage",
+    "Royal Giant",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Baby Dragon",
+    "Fireball",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Night Witch",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Goblinstein",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarians",
+    "Flying Machine",
+    "Goblin Curse",
+    "Lava Hound",
+    "Miner",
+    "Phoenix",
+    "Tombstone",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Cannon Cart",
+    "Fireball",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Mortar",
+    "Skeleton Barrel"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Guards",
+    "Hunter",
+    "Monk",
+    "Royal Giant",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Giant",
+    "Goblin Hut",
+    "Golden Knight",
+    "Lightning",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Electro Giant",
+    "Executioner",
+    "Goblin Cage",
+    "Golden Knight",
+    "Guards",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Cage",
+    "Golden Knight",
+    "Hog Rider",
+    "Royal Recruits",
+    "Zappies"
+  ],
+  [
+    "Baby Dragon",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Elixir Golem",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Dart Goblin",
+    "Fireball",
+    "Golden Knight",
+    "Ice Spirit",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Hog Rider",
+    "P.E.K.K.A",
+    "Rocket",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Boss Bandit",
+    "Executioner",
+    "Freeze",
+    "Guards",
+    "Hog Rider",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Zap"
+  ],
+  [
+    "Earthquake",
+    "Firecracker",
+    "Hog Rider",
+    "Knight",
+    "Royal Delivery",
+    "Skeletons",
+    "Tesla",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Goblins",
+    "Rascals",
+    "Rocket",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Rocket",
+    "Skeletons",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Elixir Golem",
+    "Mini P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Fisherman",
+    "Lightning",
+    "Mother Witch",
+    "Royal Recruits",
+    "Skeleton King",
+    "Zappies"
+  ],
+  [
+    "Bowler",
+    "Executioner",
+    "Freeze",
+    "Goblin Cage",
+    "Graveyard",
+    "Mega Minion",
+    "Tornado",
+    "Zappies"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Rocket",
+    "Skeleton Dragons",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Balloon",
+    "Barbarians",
+    "Fireball",
+    "Lava Hound",
+    "Mega Minion",
+    "Skeleton Dragons",
+    "Tombstone",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Berserker",
+    "Fireball",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Phoenix",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Dark Prince",
+    "Electro Wizard",
+    "Giant Snowball",
+    "Lightning",
+    "P.E.K.K.A",
+    "Ram Rider",
+    "Skeletons"
+  ],
+  [
+    "Berserker",
+    "Bomber",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Guards",
+    "Poison"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Minions",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Bomber",
+    "Dark Prince",
+    "Fireball",
+    "Giant",
+    "Mega Minion",
+    "Prince",
+    "Rage",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Flying Machine",
+    "Goblin Cage",
+    "Royal Hogs",
+    "Royal Recruits",
+    "Zappies"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Ice Spirit",
+    "Miner",
+    "Mortar",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Electro Wizard",
+    "Golden Knight",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Berserker",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Monk",
+    "Royal Ghost",
+    "Royal Giant"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Inferno Dragon",
+    "Knight",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Giant Skeleton",
+    "Giant Snowball",
+    "Guards",
+    "Hog Rider"
+  ],
+  [
+    "Barbarian Barrel",
+    "Earthquake",
+    "Firecracker",
+    "Goblin Hut",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Fireball",
+    "Goblin Gang",
+    "Knight",
+    "Mortar",
+    "Skeleton Barrel",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Inferno Dragon",
+    "Monk",
+    "Royal Giant",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Executioner",
+    "Fire Spirit",
+    "Goblin Cage",
+    "Golden Knight",
+    "Graveyard",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Gang",
+    "Goblinstein",
+    "Ice Wizard",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Battle Healer",
+    "Elixir Golem",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Monk",
+    "Witch"
+  ],
+  [
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Royal Ghost",
+    "Skeletons",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Dart Goblin",
+    "Ice Spirit",
+    "Miner",
+    "Mini P.E.K.K.A",
+    "Rocket",
+    "The Log",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Ice Spirit",
+    "Miner",
+    "Minions",
+    "Rocket",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Ice Wizard",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Barrel"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Goblinstein",
+    "Ice Wizard",
+    "Lightning",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Bandit",
+    "Boss Bandit",
+    "Heal Spirit",
+    "Magic Archer",
+    "Mother Witch",
+    "Royal Ghost",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Dark Prince",
+    "Electro Dragon",
+    "Fireball",
+    "Giant",
+    "Miner",
+    "Phoenix",
+    "Prince",
+    "Zap"
+  ],
+  [
+    "Balloon",
+    "Bats",
+    "Executioner",
+    "Lumberjack",
+    "Mighty Miner",
+    "Skeletons",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Giant",
+    "Goblinstein",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Sparky",
+    "Tornado",
+    "Vines",
+    "Wizard"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Inferno Dragon",
+    "Monk",
+    "Mother Witch",
+    "Tornado"
+  ],
+  [
+    "Archers",
+    "Balloon",
+    "Barbarian Barrel",
+    "Bomber",
+    "Freeze",
+    "Giant Snowball",
+    "Lumberjack",
+    "Skeleton Dragons"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Ice Spirit",
+    "Knight",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Skeleton Barrel",
+    "Skeleton King"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Furnace",
+    "Giant Snowball",
+    "Guards",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Bomb Tower",
+    "Magic Archer",
+    "Miner",
+    "Skeletons",
+    "The Log",
+    "Tornado",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "The Log",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Dark Prince",
+    "Elixir Collector",
+    "Ice Golem",
+    "Minions",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Giant Snowball",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Minions",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Golden Knight",
+    "Lumberjack",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Fireball",
+    "Lava Hound",
+    "Mega Minion",
+    "Tombstone",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Dark Prince",
+    "Fireball",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Musketeer",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Ram Rider"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Fisherman",
+    "Minions",
+    "Monk",
+    "Royal Giant",
+    "Skeletons",
+    "Spear Goblins"
+  ],
+  [
+    "Bomb Tower",
+    "Dart Goblin",
+    "Goblinstein",
+    "Guards",
+    "Poison",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Elixir Golem",
+    "Mini P.E.K.K.A",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Giant Snowball",
+    "Ice Wizard",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Vines",
+    "Witch",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Electro Spirit",
+    "Executioner",
+    "Monk",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Giant",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Cannon",
+    "Executioner",
+    "Guards",
+    "Miner",
+    "Tornado",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Bowler",
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Guards",
+    "Minions",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Fireball",
+    "Ice Spirit",
+    "Little Prince",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Barbarians",
+    "Electro Wizard",
+    "Fireball",
+    "Giant Skeleton",
+    "The Log",
+    "Tornado",
+    "Wizard"
+  ],
+  [
+    "Battle Ram",
+    "Boss Bandit",
+    "Cannon Cart",
+    "Electro Spirit",
+    "Executioner",
+    "Rage",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Dark Prince",
+    "Executioner",
+    "Fisherman",
+    "Giant Snowball",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Goblin Barrel",
+    "Goblins",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Princess",
+    "Rocket",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Executioner",
+    "Goblin Cage",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Tornado",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Giant Snowball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Mega Knight",
+    "Poison",
+    "Ram Rider"
+  ],
+  [
+    "Bandit",
+    "Cannon",
+    "Electro Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Little Prince",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Firecracker",
+    "Goblin Gang",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Royal Hogs",
+    "The Log",
+    "Vines"
+  ],
+  [
+    "Executioner",
+    "Hog Rider",
+    "Knight",
+    "Miner",
+    "P.E.K.K.A",
+    "Skeletons",
+    "Tornado",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Fireball",
+    "Goblin Gang",
+    "Mighty Miner",
+    "Minions",
+    "Royal Recruits",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Giant",
+    "Goblin Cage",
+    "Lightning",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Inferno Dragon",
+    "Rage",
+    "Tornado"
+  ],
+  [
+    "Battle Healer",
+    "Bomb Tower",
+    "Bomber",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Inferno Dragon",
+    "Rage",
+    "Void"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Fireball",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Dark Prince",
+    "Electro Wizard",
+    "Elite Barbarians",
+    "Goblin Giant",
+    "Heal Spirit",
+    "Rage",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Balloon",
+    "Giant Skeleton",
+    "Hunter",
+    "Ice Golem",
+    "Miner",
+    "Minions",
+    "The Log",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Goblin Gang",
+    "Mortar",
+    "Phoenix",
+    "Skeleton Barrel",
+    "Skeleton King"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomber",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Ram Rider"
+  ],
+  [
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Skeletons",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Valkyrie",
+    "Vines",
+    "Witch",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Mighty Miner",
+    "Royal Recruits",
+    "Skeletons",
+    "Suspicious Bush",
+    "Wall Breakers"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bandit",
+    "Barbarians",
+    "Battle Ram",
+    "Heal Spirit",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Electro Wizard",
+    "Elite Barbarians",
+    "Freeze",
+    "Magic Archer",
+    "P.E.K.K.A",
+    "Valkyrie"
+  ],
+  [
+    "Bomb Tower",
+    "Giant Snowball",
+    "Graveyard",
+    "Knight",
+    "Little Prince",
+    "Poison",
+    "Rascals",
+    "Skeletons"
+  ],
+  [
+    "Bomb Tower",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Bomber",
+    "Fireball",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Phoenix",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Dark Prince",
+    "Elixir Collector",
+    "Fireball",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Musketeer",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Barbarians",
+    "Fireball",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Ice Golem",
+    "Miner",
+    "Minion Horde",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Graveyard",
+    "Ice Wizard",
+    "Knight",
+    "Poison",
+    "Tombstone",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Flying Machine",
+    "Goblin Gang",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Skeleton Army",
+    "Skeleton King"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Valkyrie",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Graveyard",
+    "Inferno Dragon",
+    "Poison",
+    "Valkyrie",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Heal Spirit",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons",
+    "Three Musketeers"
+  ],
+  [
+    "Arrows",
+    "Dark Prince",
+    "Earthquake",
+    "Giant",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Boss Bandit",
+    "Electro Spirit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Goblin Cage",
+    "Heal Spirit",
+    "Tornado"
+  ],
+  [
+    "Electro Spirit",
+    "Fisherman",
+    "Guards",
+    "Lightning",
+    "Monk",
+    "Royal Giant",
+    "The Log",
+    "Wizard"
+  ],
+  [
+    "Archer Queen",
+    "Bandit",
+    "Barbarian Barrel",
+    "Fireball",
+    "Inferno Dragon",
+    "Mega Knight",
+    "Ram Rider",
+    "Zap"
+  ],
+  [
+    "Fireball",
+    "Goblin Cage",
+    "Goblins",
+    "Lava Hound",
+    "Mega Minion",
+    "Spirit Empress",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Archers",
+    "Barbarian Barrel",
+    "Bats",
+    "Fireball",
+    "Goblin Gang",
+    "Miner",
+    "Mortar",
+    "Rascals"
+  ],
+  [
+    "Dart Goblin",
+    "Fireball",
+    "Goblin Drill",
+    "Inferno Tower",
+    "Skeleton Army",
+    "Skeleton King",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Elixir Golem",
+    "Executioner",
+    "Goblin Machine",
+    "Night Witch",
+    "Rage",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Hunter",
+    "Ice Golem",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons",
+    "Three Musketeers"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Executioner",
+    "Heal Spirit",
+    "Mother Witch",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Electro Wizard",
+    "Fireball",
+    "Minions",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Goblin Cage",
+    "Guards",
+    "Lava Hound",
+    "Lightning",
+    "Mega Minion",
+    "Valkyrie"
+  ],
+  [
+    "Cannon",
+    "Electro Spirit",
+    "Fireball",
+    "Minions",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Golden Knight",
+    "Guards",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Mother Witch",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Bats",
+    "Freeze",
+    "Inferno Tower",
+    "Lumberjack",
+    "Skeleton Army",
+    "Valkyrie"
+  ],
+  [
+    "Boss Bandit",
+    "Elite Barbarians",
+    "Executioner",
+    "Freeze",
+    "Guards",
+    "Hog Rider",
+    "Minion Horde",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Hog Rider",
+    "Knight",
+    "Lightning",
+    "Royal Delivery",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Bomber",
+    "Bowler",
+    "Fireball",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Phoenix",
+    "Vines"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Cannon",
+    "Ice Spirit",
+    "Miner",
+    "Poison",
+    "Skeletons",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Bomber",
+    "Golem",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Skeleton Army",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Executioner",
+    "Goblin Cage",
+    "Monk",
+    "Tornado"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Guards",
+    "Hog Rider",
+    "Ice Spirit",
+    "Knight",
+    "Lightning",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Earthquake",
+    "Electro Spirit",
+    "Firecracker",
+    "Hog Rider",
+    "Mighty Miner",
+    "Skeletons"
+  ],
+  [
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "The Log"
+  ],
+  [
+    "Battle Ram",
+    "Dark Prince",
+    "Electro Wizard",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Golden Knight",
+    "Golem",
+    "Lightning",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Dark Prince",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Mother Witch",
+    "Night Witch",
+    "Rage",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Lumberjack",
+    "Magic Archer",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bomber",
+    "Electro Giant",
+    "Goblin Hut",
+    "Knight",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Archer Queen",
+    "Electro Spirit",
+    "Knight",
+    "Lightning",
+    "Mortar",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Bandit",
+    "Barbarians",
+    "Cannon Cart",
+    "Goblin Barrel",
+    "Princess",
+    "Rascals",
+    "Rocket",
+    "The Log"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Lumberjack",
+    "Minions",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Bomber",
+    "Hog Rider",
+    "Mega Knight",
+    "Minions",
+    "Royal Ghost",
+    "Spirit Empress",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Fireball",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Skeleton Dragons",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Cannon Cart",
+    "Clone",
+    "Furnace",
+    "Giant Skeleton",
+    "Goblin Hut",
+    "Skeleton Barrel",
+    "Skeleton Dragons",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Furnace",
+    "Giant Snowball",
+    "Goblin Hut",
+    "Graveyard",
+    "Knight",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Goblin Gang",
+    "Ice Wizard",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel"
+  ],
+  [
+    "Dart Goblin",
+    "Fireball",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeletons",
+    "The Log",
+    "Valkyrie"
+  ],
+  [
+    "Baby Dragon",
+    "Bowler",
+    "Fireball",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Phoenix",
+    "Royal Ghost",
+    "Vines"
+  ],
+  [
+    "Archer Queen",
+    "Elixir Collector",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Mini P.E.K.K.A",
+    "Skeletons",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Miner",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Electro Spirit",
+    "Golden Knight",
+    "Graveyard",
+    "Inferno Dragon",
+    "P.E.K.K.A",
+    "Rage",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Archer Queen",
+    "Barbarian Barrel",
+    "Cannon",
+    "Miner",
+    "Poison",
+    "Skeletons",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Boss Bandit",
+    "Dart Goblin",
+    "Fireball",
+    "Guards",
+    "Minions",
+    "Royal Ghost"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bats",
+    "Elixir Collector",
+    "Ice Spirit",
+    "Knight",
+    "Mortar",
+    "Skeletons"
+  ],
+  [
+    "Barbarians",
+    "Battle Healer",
+    "Bomber",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Giant",
+    "Goblinstein",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Royal Ghost",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Bomber",
+    "Elixir Collector",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Rage",
+    "Royal Ghost",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Cannon Cart",
+    "Golden Knight",
+    "Heal Spirit",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Executioner",
+    "Goblin Hut",
+    "Graveyard",
+    "Guards",
+    "Ice Spirit",
+    "Knight",
+    "Poison"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Executioner",
+    "Goblin Drill",
+    "Golden Knight",
+    "Poison",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Executioner",
+    "Goblin Hut",
+    "Graveyard",
+    "Guards",
+    "Ice Spirit",
+    "Knight",
+    "Poison",
+    "Vines"
+  ],
+  [
+    "Cannon",
+    "Electro Spirit",
+    "Furnace",
+    "Hog Rider",
+    "Lightning",
+    "Mighty Miner",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Berserker",
+    "Dart Goblin",
+    "Goblins",
+    "Ice Spirit",
+    "Royal Ghost",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Golden Knight",
+    "Lumberjack",
+    "Minions",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Cannon",
+    "Electro Spirit",
+    "Fireball",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Electro Spirit",
+    "Hunter",
+    "Miner",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Dark Prince",
+    "Fireball",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Musketeer",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Furnace",
+    "Goblin Drill",
+    "Mighty Miner",
+    "Poison",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Electro Spirit",
+    "Fisherman",
+    "Guards",
+    "Monk",
+    "Rocket",
+    "Royal Giant",
+    "The Log",
+    "Wizard"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Golem",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Valkyrie",
+    "Zappies"
+  ],
+  [
+    "Bomber",
+    "Giant Snowball",
+    "Goblin Hut",
+    "Graveyard",
+    "Guards",
+    "Knight",
+    "Poison",
+    "Rascals"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Executioner",
+    "Freeze",
+    "Lumberjack",
+    "P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Freeze",
+    "Graveyard",
+    "Inferno Dragon",
+    "Knight",
+    "Tornado"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Giant Snowball",
+    "Ice Golem",
+    "Miner",
+    "Musketeer",
+    "Skeletons"
+  ],
+  [
+    "Cannon",
+    "Electro Spirit",
+    "Executioner",
+    "Goblin Drill",
+    "Golden Knight",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Electro Wizard",
+    "Goblin Hut",
+    "Lightning",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Balloon",
+    "Bomber",
+    "Fireball",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Minions",
+    "Skeleton Army",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Miner",
+    "Minions",
+    "Rocket",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Musketeer",
+    "Royal Ghost",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Barbarians",
+    "Giant",
+    "Graveyard",
+    "Sparky",
+    "Tornado",
+    "Wizard",
+    "Zap",
+    "Zappies"
+  ],
+  [
+    "Clone",
+    "Electro Wizard",
+    "Giant Skeleton",
+    "Minion Horde",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Sparky",
+    "Tornado"
+  ],
+  [
+    "Bandit",
+    "Barbarians",
+    "Dark Prince",
+    "Goblin Barrel",
+    "Princess",
+    "Rascals",
+    "Rocket",
+    "The Log"
+  ],
+  [
+    "Bowler",
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Baby Dragon",
+    "Fireball",
+    "Goblins",
+    "Lava Hound",
+    "Spirit Empress",
+    "Tombstone",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Electro Dragon",
+    "Fireball",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Tombstone",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Bowler",
+    "Electro Giant",
+    "Knight",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Mighty Miner",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Bowler",
+    "Freeze",
+    "Graveyard",
+    "Ice Wizard",
+    "Inferno Dragon",
+    "Skeletons",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Goblin Cage",
+    "Hog Rider",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Poison",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Mother Witch",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Vines",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Firecracker",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Skeleton Army",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Heal Spirit",
+    "Magic Archer",
+    "Mother Witch",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Dark Prince",
+    "Fireball",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Musketeer",
+    "Skeletons",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Golden Knight",
+    "Heal Spirit",
+    "Inferno Dragon",
+    "Lightning",
+    "Magic Archer",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Lightning",
+    "Minions",
+    "Night Witch",
+    "Skeleton Army",
+    "Zap"
+  ],
+  [
+    "Bowler",
+    "Fireball",
+    "Firecracker",
+    "Goblin Drill",
+    "Inferno Tower",
+    "Knight",
+    "Royal Delivery",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Executioner",
+    "Goblin Cage",
+    "Monk",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Knight",
+    "Little Prince",
+    "Minions",
+    "Mortar",
+    "Poison",
+    "Skeleton Barrel",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Fireball",
+    "Golden Knight",
+    "Heal Spirit",
+    "Inferno Dragon",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Hunter",
+    "Ice Spirit",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons",
+    "Three Musketeers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Earthquake",
+    "Goblin Hut",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons",
+    "Spirit Empress"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Dark Prince",
+    "Electro Wizard",
+    "Fireball",
+    "P.E.K.K.A",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Bomber",
+    "Golem",
+    "Lightning",
+    "Lumberjack",
+    "Mega Minion",
+    "Night Witch"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Graveyard",
+    "Ice Wizard",
+    "Poison",
+    "Valkyrie",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Barbarians",
+    "Bowler",
+    "Fireball",
+    "Giant",
+    "Inferno Tower",
+    "Miner",
+    "Night Witch",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Executioner",
+    "Golden Knight",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Guards",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost"
+  ],
+  [
+    "Bomber",
+    "Electro Spirit",
+    "Knight",
+    "Princess",
+    "Rocket",
+    "Royal Delivery",
+    "Tesla",
+    "X-Bow"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Golden Knight",
+    "Ice Wizard",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Berserker",
+    "Bomber",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Dark Prince",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Rage",
+    "Witch",
+    "Zap"
+  ],
+  [
+    "Balloon",
+    "Giant Skeleton",
+    "Hunter",
+    "Ice Golem",
+    "Miner",
+    "Minions",
+    "Skeletons",
+    "Zap"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Electro Wizard",
+    "Executioner",
+    "Fireball",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Goblin Cage",
+    "Golem",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Valkyrie",
+    "Zappies"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Dark Prince",
+    "Electro Giant",
+    "Goblin Cage",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Berserker",
+    "Bomber",
+    "Earthquake",
+    "Electro Spirit",
+    "Lava Hound"
+  ],
+  [
+    "Arrows",
+    "Fisherman",
+    "Goblin Giant",
+    "Goblin Machine",
+    "Minions",
+    "P.E.K.K.A",
+    "Rage",
+    "Vines"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Dark Prince",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Heal Spirit",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Bomber",
+    "Earthquake",
+    "Electro Spirit",
+    "Fisherman",
+    "Mortar",
+    "Royal Giant",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Battle Ram",
+    "Cannon Cart",
+    "Electro Wizard",
+    "Golden Knight",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblinstein",
+    "Ice Wizard",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Dragon",
+    "Elixir Collector",
+    "Golem",
+    "Lumberjack",
+    "Mini P.E.K.K.A",
+    "Tornado"
+  ],
+  [
+    "Bats",
+    "Fireball",
+    "Goblin Gang",
+    "Miner",
+    "Mortar",
+    "Skeleton Dragons",
+    "Skeleton King",
+    "Spear Goblins"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Furnace",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Poison",
+    "Royal Delivery",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Boss Bandit",
+    "Giant Snowball",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Royal Ghost",
+    "Spirit Empress",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Fireball",
+    "Goblin Cage",
+    "Ice Golem",
+    "Inferno Dragon",
+    "Mega Minion",
+    "Miner",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Fireball",
+    "Lava Hound",
+    "Minions",
+    "Spirit Empress",
+    "Tombstone",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Executioner",
+    "Mini P.E.K.K.A",
+    "Monk",
+    "Tornado"
+  ],
+  [
+    "Giant Snowball",
+    "Goblin Drill",
+    "Goblin Hut",
+    "Ice Spirit",
+    "Knight",
+    "Little Prince",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Boss Bandit",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Skeleton Army",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Executioner",
+    "Hog Rider",
+    "Knight",
+    "Lightning",
+    "P.E.K.K.A",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Electro Spirit",
+    "Fisherman",
+    "Hunter",
+    "Lightning",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Heal Spirit",
+    "Lightning",
+    "Mega Knight",
+    "Minions",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Bats",
+    "Fireball",
+    "Freeze",
+    "Hog Rider",
+    "Ice Golem",
+    "Minions"
+  ],
+  [
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Monk",
+    "Royal Giant",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Golden Knight",
+    "Rocket",
+    "Skeletons",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Poison",
+    "Skeleton Army",
+    "Skeleton King"
+  ],
+  [
+    "Dart Goblin",
+    "Miner",
+    "Minion Horde",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Guards",
+    "Mighty Miner",
+    "Royal Recruits",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Boss Bandit",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Skeletons",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Ice Wizard",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "Tornado",
+    "X-Bow"
+  ],
+  [
+    "Electro Spirit",
+    "Executioner",
+    "Fisherman",
+    "Mini P.E.K.K.A",
+    "Monk",
+    "Rage",
+    "Royal Giant",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Battle Healer",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Valkyrie",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Little Prince",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Dart Goblin",
+    "Electro Spirit",
+    "Goblin Barrel",
+    "Guards",
+    "Inferno Tower",
+    "Mighty Miner",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Bomber",
+    "Dark Prince",
+    "Giant",
+    "Lightning",
+    "Mega Minion",
+    "Prince",
+    "Rage",
+    "Zap"
+  ],
+  [
+    "Fireball",
+    "Goblin Hut",
+    "Guards",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Mother Witch",
+    "Zap"
+  ],
+  [
+    "Electro Wizard",
+    "Giant Snowball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Mega Knight",
+    "Mother Witch",
+    "Poison",
+    "Ram Rider"
+  ],
+  [
+    "Archers",
+    "Arrows",
+    "Elixir Golem",
+    "Fireball",
+    "Night Witch",
+    "Rage",
+    "Skeleton Army",
+    "Skeleton King"
+  ],
+  [
+    "Goblin Drill",
+    "Goblin Hut",
+    "Little Prince",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Fireball",
+    "Guards",
+    "Hog Rider",
+    "Minions",
+    "Mortar",
+    "Musketeer",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Bandit",
+    "Cannon",
+    "Electro Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Royal Ghost",
+    "Spirit Empress",
+    "Wall Breakers"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Hog Rider",
+    "Ice Spirit",
+    "Rocket",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Balloon",
+    "Bomb Tower",
+    "Giant Snowball",
+    "Ice Golem",
+    "Miner",
+    "Musketeer",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Berserker",
+    "Bomber",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Rocket",
+    "Skeletons",
+    "Tesla"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Freeze",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Mega Minion",
+    "Tombstone",
+    "Valkyrie"
+  ],
+  [
+    "Archers",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Knight",
+    "Monk",
+    "Rage",
+    "Three Musketeers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Goblinstein",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Electro Wizard",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Bowler",
+    "Giant",
+    "Inferno Tower",
+    "Miner",
+    "Night Witch",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Battle Healer",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Monk",
+    "Night Witch",
+    "Rage"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Valkyrie",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minion Horde",
+    "Minions",
+    "Skeleton Army",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Earthquake",
+    "Fireball",
+    "Flying Machine",
+    "Giant",
+    "Golden Knight",
+    "Mother Witch",
+    "Royal Ghost",
+    "Royal Recruits"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Knight",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Tornado",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Fireball",
+    "Goblin Cage",
+    "Golem",
+    "Guards",
+    "Lumberjack",
+    "Vines",
+    "Zappies"
+  ],
+  [
+    "Barbarian Barrel",
+    "Furnace",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Skeleton Barrel",
+    "Spear Goblins"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Bomber",
+    "Flying Machine",
+    "Goblin Cage",
+    "Lava Hound",
+    "Lightning",
+    "Skeleton Dragons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Phoenix",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons"
+  ],
+  [
+    "Fireball",
+    "Fisherman",
+    "Ice Spirit",
+    "Minions",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Ice Spirit",
+    "Rocket",
+    "Royal Delivery",
+    "Skeletons",
+    "The Log",
+    "X-Bow"
+  ],
+  [
+    "Bomber",
+    "Dark Prince",
+    "Electro Giant",
+    "Goblin Cage",
+    "Inferno Dragon",
+    "Lightning",
+    "Mother Witch",
+    "Tornado"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Firecracker",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Dark Prince",
+    "Electro Giant",
+    "Goblin Cage",
+    "Ice Wizard",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Bomber",
+    "Cannon",
+    "Fireball",
+    "Goblin Drill",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Furnace",
+    "Goblin Hut",
+    "Graveyard",
+    "Knight",
+    "Poison",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Balloon",
+    "Electro Wizard",
+    "Freeze",
+    "Guards",
+    "Inferno Dragon",
+    "P.E.K.K.A",
+    "Valkyrie"
+  ],
+  [
+    "Arrows",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Lightning",
+    "Miner",
+    "Skeleton Dragons",
+    "Tombstone",
+    "Valkyrie"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bandit",
+    "Goblin Gang",
+    "Mega Knight",
+    "Prince",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Dark Prince",
+    "Fireball",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Skeletons",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Dark Prince",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Rage",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Hut",
+    "Guards",
+    "Ice Wizard",
+    "Royal Ghost",
+    "Royal Hogs"
+  ],
+  [
+    "Cannon",
+    "Earthquake",
+    "Firecracker",
+    "Goblins",
+    "Hog Rider",
+    "Ice Spirit",
+    "Mighty Miner",
+    "The Log"
+  ],
+  [
+    "Cannon",
+    "Executioner",
+    "Hog Rider",
+    "Lightning",
+    "Skeletons",
+    "The Log",
+    "Tornado",
+    "Valkyrie"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bandit",
+    "Mega Knight",
+    "Minions",
+    "Prince",
+    "Wall Breakers",
+    "Zap"
+  ],
+  [
+    "Fireball",
+    "Hog Rider",
+    "Ice Golem",
+    "Ice Spirit",
+    "Minions",
+    "Skeletons",
+    "The Log",
+    "Three Musketeers"
+  ],
+  [
+    "Battle Ram",
+    "Bomber",
+    "Freeze",
+    "Inferno Dragon",
+    "Little Prince",
+    "Mega Knight",
+    "Prince",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Fireball",
+    "Goblin Gang",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Valkyrie"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Lightning",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Skeleton Barrel"
+  ],
+  [
+    "Electro Spirit",
+    "Electro Wizard",
+    "Lightning",
+    "Mega Knight",
+    "Minions",
+    "Rage",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Lightning",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Bandit",
+    "Battle Ram",
+    "Executioner",
+    "Golden Knight",
+    "Minions",
+    "P.E.K.K.A",
+    "Royal Ghost"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Dark Prince",
+    "Elixir Collector",
+    "Ice Golem",
+    "Minion Horde",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Miner",
+    "Minions",
+    "Poison",
+    "Skeletons"
+  ],
+  [
+    "Elixir Golem",
+    "Executioner",
+    "Goblin Curse",
+    "Night Witch",
+    "Rage",
+    "Skeleton Army",
+    "Skeleton King",
+    "Void"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fisherman",
+    "Lightning",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "Witch"
+  ],
+  [
+    "Arrows",
+    "Dart Goblin",
+    "Guards",
+    "Mega Knight",
+    "Miner",
+    "Minions",
+    "Royal Ghost",
+    "Wall Breakers"
+  ],
+  [
+    "Electro Spirit",
+    "Executioner",
+    "Fisherman",
+    "Monk",
+    "P.E.K.K.A",
+    "Rage",
+    "Royal Giant",
+    "The Log"
+  ],
+  [
+    "Bowler",
+    "Executioner",
+    "Giant",
+    "Ice Spirit",
+    "Mini P.E.K.K.A",
+    "Royal Recruits",
+    "Tornado",
+    "Zap"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Goblin Barrel",
+    "Mighty Miner",
+    "Skeletons",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Berserker",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Poison",
+    "Skeletons",
+    "Spear Goblins"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Bowler",
+    "Freeze",
+    "Guards",
+    "Inferno Dragon",
+    "Knight",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Elixir Collector",
+    "Giant",
+    "Heal Spirit",
+    "Hunter",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Cannon",
+    "Fireball",
+    "Hog Rider",
+    "Ice Golem",
+    "Musketeer",
+    "Royal Ghost",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Battle Ram",
+    "Fireball",
+    "Golden Knight",
+    "Minions",
+    "Mother Witch",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Electro Wizard",
+    "Magic Archer",
+    "P.E.K.K.A",
+    "Poison",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Goblin Curse",
+    "Golem",
+    "Inferno Dragon",
+    "Miner",
+    "Night Witch",
+    "Skeleton Army",
+    "Skeleton King",
+    "Zap"
+  ],
+  [
+    "Boss Bandit",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Ice Golem",
+    "Royal Ghost",
+    "Skeletons",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Bowler",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Goblin Hut",
+    "Royal Ghost",
+    "Royal Recruits",
+    "Skeleton Barrel"
+  ],
+  [
+    "Dark Prince",
+    "Giant",
+    "Graveyard",
+    "Guards",
+    "Minion Horde",
+    "Musketeer",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Baby Dragon",
+    "Battle Healer",
+    "Dark Prince",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Monk",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Barbarians",
+    "Fireball",
+    "Inferno Dragon",
+    "Miner",
+    "Minions",
+    "Royal Giant",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Little Prince",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Royal Ghost",
+    "Skeletons"
+  ],
+  [
+    "Electro Spirit",
+    "Executioner",
+    "Hog Rider",
+    "P.E.K.K.A",
+    "Skeletons",
+    "Spirit Empress",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Berserker",
+    "Bomber",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Rocket",
+    "Skeletons"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Freeze",
+    "Giant Snowball",
+    "Knight",
+    "Lumberjack",
+    "Skeleton Dragons",
+    "Zappies"
+  ],
+  [
+    "Berserker",
+    "Boss Bandit",
+    "Executioner",
+    "Giant Snowball",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Ram Rider",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Miner",
+    "Minions",
+    "Mortar",
+    "Skeleton Army",
+    "Skeleton King",
+    "Spirit Empress"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Boss Bandit",
+    "Heal Spirit",
+    "Lumberjack",
+    "Mother Witch",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Balloon",
+    "Electro Spirit",
+    "Executioner",
+    "P.E.K.K.A",
+    "Rage",
+    "Spirit Empress",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Ice Spirit",
+    "Knight",
+    "Little Prince",
+    "Miner",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "The Log"
+  ],
+  [
+    "Barbarian Barrel",
+    "Firecracker",
+    "Goblin Hut",
+    "Ice Spirit",
+    "Lightning",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Dart Goblin",
+    "Fireball",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "Royal Ghost"
+  ],
+  [
+    "Barbarian Barrel",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Golden Knight",
+    "Heal Spirit",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Three Musketeers"
+  ],
+  [
+    "Bandit",
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Boss Bandit",
+    "Elixir Collector",
+    "Minion Horde",
+    "Royal Ghost",
+    "Three Musketeers"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Royal Ghost",
+    "Skeletons",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Fire Spirit",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Rocket",
+    "Skeleton Army"
+  ],
+  [
+    "Electro Spirit",
+    "Executioner",
+    "Monk",
+    "P.E.K.K.A",
+    "Rage",
+    "Royal Giant",
+    "Skeletons",
+    "Vines"
+  ],
+  [
+    "Fireball",
+    "Lava Hound",
+    "Skeleton Army",
+    "Skeleton Dragons",
+    "Spirit Empress",
+    "Tombstone",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Cannon",
+    "Executioner",
+    "Goblins",
+    "Golden Knight",
+    "Miner",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Goblin Hut",
+    "Lightning",
+    "Mighty Miner",
+    "Royal Hogs",
+    "Skeletons"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minion Horde",
+    "Mirror",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Battle Ram",
+    "Elixir Collector",
+    "Ice Golem",
+    "Lumberjack",
+    "Minions",
+    "Three Musketeers",
+    "Vines"
+  ],
+  [
+    "Arrows",
+    "Elixir Golem",
+    "Golem",
+    "Inferno Dragon",
+    "Night Witch",
+    "Rage",
+    "Skeleton Army",
+    "Skeleton King"
+  ],
+  [
+    "Archer Queen",
+    "Arrows",
+    "Bandit",
+    "Mega Knight",
+    "Minions",
+    "Ram Rider",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Battle Ram",
+    "Cannon Cart",
+    "Electro Wizard",
+    "Fireball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Executioner",
+    "Golden Knight",
+    "Golem",
+    "Ice Wizard",
+    "Prince",
+    "Royal Ghost",
+    "Tornado",
+    "Vines"
+  ],
+  [
+    "Executioner",
+    "Hog Rider",
+    "Ice Spirit",
+    "P.E.K.K.A",
+    "Skeletons",
+    "Spirit Empress",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Archer Queen",
+    "Cannon",
+    "Earthquake",
+    "Ice Spirit",
+    "Royal Delivery",
+    "Royal Hogs",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Giant",
+    "Goblin Cage",
+    "Knight",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Dart Goblin",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Suspicious Bush",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Arrows",
+    "Cannon Cart",
+    "Goblin Gang",
+    "Minions",
+    "Mortar",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Spear Goblins"
+  ],
+  [
+    "Bats",
+    "Fireball",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Minion Horde",
+    "Sparky",
+    "Spear Goblins",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Bowler",
+    "Electro Dragon",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Musketeer",
+    "Sparky",
+    "Zap"
+  ],
+  [
+    "Ice Wizard",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Royal Ghost",
+    "Skeleton Army",
+    "Skeleton King",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bomb Tower",
+    "Dart Goblin",
+    "Rascals",
+    "Rocket",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Wall Breakers"
+  ],
+  [
+    "Fireball",
+    "Giant Skeleton",
+    "Hog Rider",
+    "Knight",
+    "Skeleton Army",
+    "The Log",
+    "Tornado",
+    "Wizard"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Royal Ghost",
+    "Royal Giant",
+    "Skeletons",
+    "Witch"
+  ],
+  [
+    "Bomb Tower",
+    "Goblin Demolisher",
+    "Goblin Drill",
+    "Knight",
+    "Magic Archer",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Ice Spirit",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Bats",
+    "Fireball",
+    "Firecracker",
+    "Guards",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Royal Hogs",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Cannon",
+    "Electro Giant",
+    "Golden Knight",
+    "Knight",
+    "Lightning",
+    "Tornado"
+  ],
+  [
+    "Bandit",
+    "Battle Ram",
+    "Electro Wizard",
+    "Executioner",
+    "P.E.K.K.A",
+    "Royal Ghost",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Balloon",
+    "Bats",
+    "Cannon",
+    "Freeze",
+    "Giant Snowball",
+    "Ice Spirit",
+    "Lumberjack",
+    "Skeletons"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Ice Spirit",
+    "Rascals",
+    "Royal Ghost",
+    "Skeleton Barrel",
+    "Suspicious Bush"
+  ],
+  [
+    "Arrows",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Minion Horde",
+    "Minions",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Executioner",
+    "Goblin Drill",
+    "Golden Knight",
+    "Royal Ghost",
+    "Tornado",
+    "Zappies"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Ice Spirit",
+    "Princess",
+    "Valkyrie",
+    "Wall Breakers"
+  ],
+  [
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Mighty Miner",
+    "Skeletons",
+    "The Log",
+    "Wall Breakers"
+  ],
+  [
+    "Balloon",
+    "Electro Wizard",
+    "Fireball",
+    "Giant Skeleton",
+    "Giant Snowball",
+    "Guards",
+    "Miner",
+    "Tesla"
+  ],
+  [
+    "Bandit",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Ice Golem",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Bats",
+    "Elixir Collector",
+    "Giant",
+    "Minion Horde",
+    "Skeleton Army",
+    "Skeleton King",
+    "Three Musketeers"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Mini P.E.K.K.A",
+    "Phoenix",
+    "Royal Ghost",
+    "Sparky",
+    "Zap",
+    "Zappies"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Cannon",
+    "Electro Giant",
+    "Lightning",
+    "Royal Ghost",
+    "Tornado"
+  ],
+  [
+    "Dart Goblin",
+    "Electro Spirit",
+    "Goblin Gang",
+    "Mini P.E.K.K.A",
+    "Princess",
+    "Skeleton Barrel",
+    "Suspicious Bush",
+    "Wall Breakers"
+  ],
+  [
+    "Barbarian Barrel",
+    "Heal Spirit",
+    "Hunter",
+    "Royal Ghost",
+    "Royal Hogs",
+    "Skeletons",
+    "Three Musketeers",
+    "Vines"
+  ],
+  [
+    "Dart Goblin",
+    "Minions",
+    "Mother Witch",
+    "Skeleton Army",
+    "Skeleton Barrel",
+    "Skeleton King",
+    "Suspicious Bush",
+    "Vines"
+  ],
+  [
+    "Bandit",
+    "Cannon Cart",
+    "Dark Prince",
+    "Giant Snowball",
+    "Goblin Barrel",
+    "Princess",
+    "Rascals",
+    "Rocket"
+  ],
+  [
+    "Archers",
+    "Fire Spirit",
+    "Knight",
+    "Lightning",
+    "Mortar",
+    "Skeletons",
+    "The Log",
+    "Tornado"
+  ],
+  [
+    "Barbarian Barrel",
+    "Berserker",
+    "Goblin Gang",
+    "Goblinstein",
+    "Ice Wizard",
+    "Lightning",
+    "Mortar",
+    "Skeleton Barrel"
+  ],
+  [
+    "Arrows",
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Sparky",
+    "Tornado",
+    "Wizard",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Fireball",
+    "Flying Machine",
+    "Furnace",
+    "Lumberjack",
+    "Ram Rider",
+    "Royal Ghost",
+    "Zappies"
+  ],
+  [
+    "Arrows",
+    "Electro Wizard",
+    "Executioner",
+    "Golden Knight",
+    "P.E.K.K.A",
+    "Ram Rider",
+    "Tornado",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Goblin Hut",
+    "Ice Wizard",
+    "Mighty Miner",
+    "Miner",
+    "Poison",
+    "Skeletons",
+    "Wall Breakers"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Goblin Cage",
+    "Graveyard",
+    "Ice Wizard",
+    "Knight",
+    "Poison",
+    "Tornado"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Rascals",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Barbarian Barrel",
+    "Dark Prince",
+    "Electro Spirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Royal Giant",
+    "Skeletons"
+  ],
+  [
+    "Electro Spirit",
+    "Goblin Barrel",
+    "Princess",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "The Log",
+    "Valkyrie"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Bowler",
+    "Electro Dragon",
+    "Freeze",
+    "Inferno Dragon",
+    "Knight",
+    "Tornado"
+  ],
+  [
+    "Elixir Collector",
+    "Golden Knight",
+    "Ice Golem",
+    "Mini P.E.K.K.A",
+    "Minions",
+    "Royal Hogs",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Barbarian Barrel",
+    "Executioner",
+    "Giant Snowball",
+    "Golden Knight",
+    "Inferno Dragon",
+    "Lightning",
+    "Mega Knight",
+    "Ram Rider"
+  ],
+  [
+    "Barbarian Barrel",
+    "Bats",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Mega Knight",
+    "Royal Giant",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Barbarian Barrel",
+    "Fireball",
+    "Flying Machine",
+    "Goblin Cage",
+    "Royal Hogs",
+    "Royal Recruits",
+    "Zappies"
+  ],
+  [
+    "Cannon",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Knight",
+    "Princess",
+    "Rocket",
+    "Skeletons",
+    "The Log"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Golem",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Skeleton Dragons",
+    "Zappies"
+  ],
+  [
+    "Electro Spirit",
+    "Elixir Collector",
+    "Fire Spirit",
+    "Minions",
+    "Mortar",
+    "Skeletons",
+    "Valkyrie",
+    "Vines"
+  ],
+  [
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Golden Knight",
+    "Heal Spirit",
+    "Ice Golem",
+    "Royal Ghost",
+    "Three Musketeers",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Fireball",
+    "Golden Knight",
+    "Ice Wizard",
+    "Lumberjack",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Battle Healer",
+    "Dark Prince",
+    "Electro Dragon",
+    "Elixir Golem",
+    "Monk",
+    "Tornado"
+  ],
+  [
+    "Battle Ram",
+    "Boss Bandit",
+    "Cannon Cart",
+    "Electro Spirit",
+    "Mother Witch",
+    "Royal Ghost",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Baby Dragon",
+    "Barbarian Barrel",
+    "Earthquake",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Rocket",
+    "Skeleton Dragons",
+    "Valkyrie"
+  ],
+  [
+    "Balloon",
+    "Barbarian Barrel",
+    "Bats",
+    "Giant Snowball",
+    "Ice Golem",
+    "Lumberjack",
+    "Vines",
+    "Wizard"
+  ],
+  [
+    "Barbarian Barrel",
+    "Electro Wizard",
+    "Fireball",
+    "Furnace",
+    "Lumberjack",
+    "Mother Witch",
+    "Ram Rider",
+    "Royal Ghost"
+  ],
+  [
+    "Balloon",
+    "Fireball",
+    "Giant Skeleton",
+    "Hunter",
+    "Ice Golem",
+    "Miner",
+    "Minions",
+    "Zap"
+  ],
+  [
+    "Archer Queen",
+    "Electro Spirit",
+    "Elixir Collector",
+    "Fire Spirit",
+    "Ice Spirit",
+    "Skeletons",
+    "Valkyrie",
+    "X-Bow"
+  ],
+  [
+    "Barbarian Barrel",
+    "Cannon Cart",
+    "Giant",
+    "Hunter",
+    "Lightning",
+    "Rascals",
+    "Royal Ghost",
+    "Zap"
+  ],
+  [
+    "Dark Prince",
+    "Executioner",
+    "Giant",
+    "Mega Minion",
+    "Mini P.E.K.K.A",
+    "Royal Ghost",
+    "Vines",
+    "Zap"
+  ],
+  [
+    "Arrows",
+    "Barbarians",
+    "Giant",
+    "Giant Snowball",
+    "Graveyard",
+    "Minions",
+    "Sparky",
+    "Witch"
+  ],
+  [
+    "Berserker",
+    "Goblin Gang",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Skeleton King",
+    "Vines",
+    "Witch"
+  ],
+  [
+    "Bomb Tower",
+    "Dart Goblin",
+    "Giant Snowball",
+    "Graveyard",
+    "Guards",
+    "Knight",
+    "Poison",
+    "Rascals"
+  ],
+  [
+    "Baby Dragon",
+    "Balloon",
+    "Barbarians",
+    "Fireball",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Valkyrie",
+    "Zap"
+  ],
+  [
+    "Bats",
+    "Giant Snowball",
+    "Goblin Gang",
+    "Miner",
+    "Mortar",
+    "Rascals",
+    "Skeleton Barrel",
+    "Spear Goblins"
+  ]
+]
